@@ -76971,6 +76971,2348 @@
       "instrument": "",
       "historical_not_new": true,
       "alert": false
+    },
+    {
+      "id": "P62-SA-SDAIA-20260201-RISK-WORKSHOP",
+      "market": "SA",
+      "date": "2026-02-01",
+      "title": "SDAIA discusses risk-based AI oversight with government agencies",
+      "summary": "SDAIA discussed preparedness for critical and high AI risks with more than 23 government bodies, including lifecycle responsibilities, oversight, safety reports and regulatory experimentation. This was an official workshop describing emerging policy areas, not new binding obligations.",
+      "kind": "Statement",
+      "stage": "Regulator statement / workshop",
+      "topic": "AI risk management and assurance",
+      "issue": "AI risk management and assurance",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.spa.gov.sa/N2502719",
+      "source": "https://www.spa.gov.sa/N2502719",
+      "venue": "SDAIA",
+      "role": "Government institution",
+      "office": "SDAIA",
+      "priority": false,
+      "citations": [
+        "https://www.spa.gov.sa/N2502719"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-SA-ISTITLAA-20261208-RESPONSIBLE-AI-RESULTS",
+      "market": "SA",
+      "date": "2026-12-08",
+      "title": "Istitlaa confirms publication of Responsible AI Policy consultation results",
+      "summary": "Istitlaa reported that the Responsible AI Policy draft results report was among 24 consultation results published during November 2026. The announcement does not establish which feedback or amendments were specific to the draft or confirm final adoption.",
+      "kind": "Policy",
+      "stage": "Consultation results announcement, final adoption not confirmed",
+      "topic": "Responsible AI policy consultation status",
+      "issue": "Responsible AI policy consultation status",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://www.spa.gov.sa/N2746030",
+      "source": "https://www.spa.gov.sa/N2746030",
+      "venue": "Istitlaa, Saudi Business Center",
+      "role": "Government institution",
+      "office": "Istitlaa, Saudi Business Center",
+      "priority": true,
+      "citations": [
+        "https://www.spa.gov.sa/N2746030"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-18478",
+      "market": "MY",
+      "date": "2025-06-23",
+      "title": "Children’s Commissioner calls for Facebook safeguards",
+      "summary": "Called for police investigation of reported online sexual harassment involving children, proactive MCMC action against unlawful accounts and content, and stronger platform safeguards. This was a commissioner’s recommendation, not a platform order.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Facebook child exploitation safeguards",
+      "issue": "Facebook child exploitation safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2025/06/kenyataan-media-no-28-2025-occ_kanak-kanak-wajib-dilindungi-daripada-eksploitasi-di-media-sosial/",
+      "venue": "Dr Farah Nini Dusuki",
+      "role": "Children’s Commissioner",
+      "office": "SUHAKAM",
+      "priority": true,
+      "speaker": "Dr Farah Nini Dusuki",
+      "source": "https://suhakam.org.my/2025/06/kenyataan-media-no-28-2025-occ_kanak-kanak-wajib-dilindungi-daripada-eksploitasi-di-media-sosial/",
+      "citations": [
+        "https://suhakam.org.my/2025/06/kenyataan-media-no-28-2025-occ_kanak-kanak-wajib-dilindungi-daripada-eksploitasi-di-media-sosial/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-18622",
+      "market": "MY",
+      "date": "2025-08-18",
+      "title": "Children’s Commissioner proposes national reporting portal",
+      "summary": "Proposed a nationwide multilingual anti-bullying portal with anonymous reporting, accessibility features and links to social media takedown requests and authorities including MCMC, police and schools. This proposal was not an adopted portal requirement.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Cyberbullying reporting",
+      "issue": "Cyberbullying reporting",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://suhakam.org.my/2025/08/media-statement-no-35-2025-occ_bullying-is-a-violation-of-childrens-rights-occ-urges-stronger-action-in-schools/",
+      "venue": "Office of the Children’s Commissioner",
+      "role": "Independent children’s rights body",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2025/08/media-statement-no-35-2025-occ_bullying-is-a-violation-of-childrens-rights-occ-urges-stronger-action-in-schools/",
+      "citations": [
+        "https://suhakam.org.my/2025/08/media-statement-no-35-2025-occ_bullying-is-a-violation-of-childrens-rights-occ-urges-stronger-action-in-schools/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-18626",
+      "market": "MY",
+      "date": "2025-08-19",
+      "title": "Commissioner urges proactive protection of child identities",
+      "summary": "Urged Facebook, Instagram and TikTok to update standards and proactively flag or remove content disclosing identities of children involved in court proceedings under Child Act section 15. This is an independent body recommendation, not an imposed order.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Child identity and safety",
+      "issue": "Child identity and safety",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/wp-json/wp/v2/posts/18626",
+      "venue": "Office of the Children’s Commissioner",
+      "role": "Independent children’s rights body",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/wp-json/wp/v2/posts/18626",
+      "citations": [
+        "https://suhakam.org.my/wp-json/wp/v2/posts/18626"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-19167",
+      "market": "MY",
+      "date": "2025-12-16",
+      "title": "Children’s Commissioner endorses deemed licensing and child safeguards",
+      "summary": "Welcomed deemed licensing of large social media and messaging providers under CMA section 46A from January 1, 2026. Called for safe defaults, age-appropriate safeguards, moderation and effective reporting and remedies. This is an independent body position.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Platform accountability",
+      "issue": "Platform accountability",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2025/12/media-statement-no-57-occ-calls-for-enhanced-platform-responsibility-to-ensure-childrens-online-safety/",
+      "venue": "Office of the Children’s Commissioner",
+      "role": "Independent children’s rights body",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2025/12/media-statement-no-57-occ-calls-for-enhanced-platform-responsibility-to-ensure-childrens-online-safety/",
+      "citations": [
+        "https://suhakam.org.my/2025/12/media-statement-no-57-occ-calls-for-enhanced-platform-responsibility-to-ensure-childrens-online-safety/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-19484",
+      "market": "MY",
+      "date": "2026-03-15",
+      "title": "Joint statement calls for protection of children targeted online",
+      "summary": "SUHAKAM and the All-Party Parliamentary Group on Children’s Rights called for a moratorium on the use of security detention for children targeted through gaming and social media, urging protection and rehabilitation under child justice safeguards. This was advocacy, not a new rule.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Child online radicalization",
+      "issue": "Child online radicalization",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "url": "https://suhakam.org.my/2026/03/joint-press-statement-suhakam-apgmm-cr-children-exploited-online-for-terrorism-should-not-be-detained-under-sosma-but-provided-appropriate-protetion-and-intervention/",
+      "venue": "SUHAKAM and APPGM-CR",
+      "role": "Independent human rights body and cross-party parliamentary group",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2026/03/joint-press-statement-suhakam-apgmm-cr-children-exploited-online-for-terrorism-should-not-be-detained-under-sosma-but-provided-appropriate-protetion-and-intervention/",
+      "citations": [
+        "https://suhakam.org.my/2026/03/joint-press-statement-suhakam-apgmm-cr-children-exploited-online-for-terrorism-should-not-be-detained-under-sosma-but-provided-appropriate-protetion-and-intervention/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-19528",
+      "market": "MY",
+      "date": "2026-04-17",
+      "title": "SUHAKAM calls for review of online speech law",
+      "summary": "Called for review of Communications and Multimedia Act section 233 and restraint in criminal action for nonviolent online expression following a reported TikTok user arrest. Advocated legality, necessity, proportionality and due process. This was not a court finding.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Online speech and content regulation",
+      "issue": "Online speech and content regulation",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2026/04/media-statement-no-19-2026_suhakam-calls-for-restraint-and-review-of-laws-following-arrest-of-social-media-user/",
+      "venue": "SUHAKAM",
+      "role": "Independent human rights commission",
+      "office": "SUHAKAM",
+      "priority": false,
+      "source": "https://suhakam.org.my/2026/04/media-statement-no-19-2026_suhakam-calls-for-restraint-and-review-of-laws-following-arrest-of-social-media-user/",
+      "citations": [
+        "https://suhakam.org.my/2026/04/media-statement-no-19-2026_suhakam-calls-for-restraint-and-review-of-laws-following-arrest-of-social-media-user/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-19722",
+      "market": "MY",
+      "date": "2026-06-25",
+      "title": "SUHAKAM calls for stronger response to online hate",
+      "summary": "Called for proportionate enforcement of existing laws against online hate and harassment, stronger digital safety measures and platform participation in digital literacy. This was an independent commission recommendation, not an enforcement decision.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Online hate and harassment",
+      "issue": "Online hate and harassment",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2026/06/media-statement-no-37-2026_suhakam-calls-for-stronger-measures-against-online-hate-cyberbullying-and-incitement-to-violence/",
+      "venue": "SUHAKAM",
+      "role": "Independent human rights commission",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2026/06/media-statement-no-37-2026_suhakam-calls-for-stronger-measures-against-online-hate-cyberbullying-and-incitement-to-violence/",
+      "citations": [
+        "https://suhakam.org.my/2026/06/media-statement-no-37-2026_suhakam-calls-for-stronger-measures-against-online-hate-cyberbullying-and-incitement-to-violence/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-19868",
+      "market": "MY",
+      "date": "2026-09-11",
+      "title": "Children’s Commissioners urge safer reporting and cyberbullying redress",
+      "summary": "Citing PISA 2025 results showing 5% of Malaysian students reported hurtful online postings without consent, compared with 3% across OECD countries, the commissioners urged safe reporting, protection from retaliation and cooperation with digital stakeholders. Not a new platform obligation.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Cyberbullying and redress",
+      "issue": "Cyberbullying and redress",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2026/09/occ-media-statement-no-53-2026_pisa-2025-findings-on-bullying_childrens-safety-dignity-and-wellbeing-must-be-prioritise/",
+      "venue": "Children’s Commissioners",
+      "role": "Independent children’s rights body",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2026/09/occ-media-statement-no-53-2026_pisa-2025-findings-on-bullying_childrens-safety-dignity-and-wellbeing-must-be-prioritise/",
+      "citations": [
+        "https://suhakam.org.my/2026/09/occ-media-statement-no-53-2026_pisa-2025-findings-on-bullying_childrens-safety-dignity-and-wellbeing-must-be-prioritise/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-20120",
+      "market": "MY",
+      "date": "2026-10-20",
+      "title": "SUHAKAM recommends stronger platform self-regulation",
+      "summary": "Following an October 15 parliamentary committee briefing, SUHAKAM recommended stronger platform self-regulation against discriminatory portrayals, victim-blaming and normalization of gender-based violence, with expression safeguards. This was a collective commission statement and nonbinding recommendation.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Digital gender-based violence",
+      "issue": "Digital gender-based violence",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2026/10/media-statement-no-72-2026_suhakam-calls-for-legal-recognition-of-femicide-and-stronger-action-to-end-gender-based-violence/",
+      "venue": "SUHAKAM",
+      "role": "Independent human rights commission",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2026/10/media-statement-no-72-2026_suhakam-calls-for-legal-recognition-of-femicide-and-stronger-action-to-end-gender-based-violence/",
+      "citations": [
+        "https://suhakam.org.my/2026/10/media-statement-no-72-2026_suhakam-calls-for-legal-recognition-of-femicide-and-stronger-action-to-end-gender-based-violence/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MY-SUHAKAM-WP-20291",
+      "market": "MY",
+      "date": "2026-12-16",
+      "title": "SUHAKAM seeks platform cooperation on online threats",
+      "summary": "SUHAKAM reported lodging police reports of online attacks and planned referral to MCMC, calling for investigation of online sexual threats and platform cooperation while protecting evidence and privacy. No sanction was confirmed.",
+      "kind": "Statement",
+      "stage": "Official independent-body recommendation / statement",
+      "topic": "Online threats and platform cooperation",
+      "issue": "Online threats and platform cooperation",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://suhakam.org.my/2026/12/media-statement-no-88-2026_suhakam-calls-for-compassion-and-respect-amid-rising-online-hostility/",
+      "venue": "SUHAKAM",
+      "role": "Independent human rights commission",
+      "office": "SUHAKAM",
+      "priority": true,
+      "source": "https://suhakam.org.my/2026/12/media-statement-no-88-2026_suhakam-calls-for-compassion-and-respect-amid-rising-online-hostility/",
+      "citations": [
+        "https://suhakam.org.my/2026/12/media-statement-no-88-2026_suhakam-calls-for-compassion-and-respect-amid-rising-online-hostility/"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-TH-HOUSE-RIA060-2569-RUDKLAO-20260915",
+      "market": "TH",
+      "date": "2026-09-15",
+      "title": "House reports consultation on Rudklao’s Penal Code child safety amendment",
+      "summary": "A separate MP-sponsored Penal Code amendment would criminalize grooming, inappropriate sexual communication, sextortion and repeated stalking or bullying, including computer-mediated conduct. Parliament consulted May 27 to July 10 and posted its impact report September 15. Proposed, not enacted.",
+      "kind": "Legislation",
+      "stage": "Impact assessment published · separate MP proposal, not enacted",
+      "topic": "Child safety and criminal law amendment",
+      "issue": "Grooming, stalking and cyberbullying",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "General / other"
+      ],
+      "url": "https://www.parliament.go.th/section77/manage/files/file_20260915094806_2_576.pdf",
+      "citations": [
+        "https://www.parliament.go.th/section77/manage/files/file_20260915094806_2_576.pdf",
+        "https://www.parliament.go.th/section77/manage/files/file_20260527061935_1_576.pdf"
+      ],
+      "speaker": "Rudklao Intawong Suwankiri",
+      "role": "MP, bill sponsor",
+      "office": "House of Representatives",
+      "venue": "House of Representatives",
+      "priority": true,
+      "source": "https://www.parliament.go.th/section77/manage/files/file_20260915094806_2_576.pdf",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "VN-DECISION-33-2026-HIGH-RISK-AI@2026-06-30",
+      "market": "VN",
+      "date": "2026-06-30",
+      "title": "Vietnam issues high-risk AI system list and compliance deadlines",
+      "summary": "Decision 33 designates high-risk AI systems from August 15, 2026. Existing listed health, education and financial systems must comply before September 1, 2027, and other listed systems before March 1, 2027. Authorities may suspend or terminate systems posing serious harm during transition.",
+      "kind": "Legislation",
+      "stage": "Issued · Effective August 15, 2026",
+      "topic": "AI governance",
+      "issue": "AI governance",
+      "sectors": [
+        "General / other"
+      ],
+      "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/14/469951-1784024086_v1_1784024564_signed.pdf?download=1",
+      "source": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/14/469951-1784024086_v1_1784024564_signed.pdf?download=1",
+      "role": "Prime Minister’s office",
+      "venue": "Official Gazette No. 395 July 14, 2026",
+      "citations": [
+        "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/14/469951-1784024086_v1_1784024564_signed.pdf?download=1",
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/33-qdttg.signed.pdf"
+      ],
+      "span": "Gazette pp 56–58, Articles 1–4, Annex",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "instrument": ""
+    },
+    {
+      "id": "VN-DECISION-821-2026-PLATFORM-PROCEDURES@2026-04-10",
+      "market": "VN",
+      "date": "2026-04-10",
+      "title": "Vietnam updates online game and social-network licensing procedures",
+      "summary": "Ministry Decision 821 revises social-network and G1 game licensing, G1 release decisions and provincial G2 to G4 game release-notification procedures. It repeals specified reissuance procedures, including social-network licenses and G1 game licenses and release decisions, under Decree 116.",
+      "kind": "Implementation",
+      "stage": "Effective April 10, 2026",
+      "topic": "Gaming regulation",
+      "issue": "Gaming regulation",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://bvhttdl.gov.vn/uploads/pdf/2026/04/13/noi-dung-tthc.pdf",
+      "source": "https://bvhttdl.gov.vn/uploads/pdf/2026/04/13/noi-dung-tthc.pdf",
+      "role": "Ministry of Culture, Sports and Tourism",
+      "venue": "Signed ministerial decision and annex",
+      "citations": [
+        "https://bvhttdl.gov.vn/uploads/pdf/2026/04/13/noi-dung-tthc.pdf",
+        "https://bvhttdl.gov.vn/uploads/pdf/2026/04/13/q-821.pdf"
+      ],
+      "span": "Annex Part I pp 2–4; signed Decision Articles 1–3",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "instrument": ""
+    },
+    {
+      "id": "VN-DECISION-999-2026-TEMPORARY-PLATFORM-PROCEDURES@2026-05-04",
+      "market": "VN",
+      "date": "2026-05-04",
+      "title": "Vietnam temporarily decentralizes gaming and social-network licensing renewals",
+      "summary": "Decision 999 places social-network license amendments and renewals and G1 game license renewals with provincial culture departments from June 1, 2026 through March 1, 2027. It temporarily repeals the administrative contact-information notification procedure for foreign cross-border information providers.",
+      "kind": "Implementation",
+      "stage": "Temporary procedures from April 29 and June 1, 2026",
+      "topic": "Gaming regulation",
+      "issue": "Gaming regulation",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://bvhttdl.gov.vn/uploads/pdf/2026/05/07/qd-999.pdf",
+      "source": "https://bvhttdl.gov.vn/uploads/pdf/2026/05/07/qd-999.pdf",
+      "role": "Ministry of Culture, Sports and Tourism",
+      "venue": "Signed ministerial decision",
+      "citations": [
+        "https://bvhttdl.gov.vn/uploads/pdf/2026/05/07/qd-999.pdf",
+        "https://bvhttdl.gov.vn/uploads/pdf/2026/05/07/sdbs-noi-dung-cu-the-tthc-nq18.pdf"
+      ],
+      "span": "Signed Decision p4 rows 3–5; pp7–8, section 3.2 rows 4–5",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "instrument": ""
+    },
+    {
+      "id": "LA-MTC-CHILD-ONLINE-SAFETY-NAP-DRAFT@2025-09-08",
+      "market": "LA",
+      "date": "2025-09-08",
+      "title": "Laos convenes online child protection workshop to inform draft action plan",
+      "summary": "Deputy Technology and Communications Minister Santisouk Simmalavong identified online grooming, cyberbullying and child sexual abuse material as causes of lasting harm at a national workshop informing the draft 2026 to 2030 violence against children action plan.",
+      "kind": "Statement",
+      "stage": "Ministerial statement at draft action plan workshop",
+      "topic": "Child online safety",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://cawmc.mtc.gov.la/cawmc/backend/web/index.php?id=624&r=site%2Fdetail",
+      "source": "https://cawmc.mtc.gov.la/cawmc/backend/web/index.php?id=624&r=site%2Fdetail",
+      "speaker": "ສັນຕິສຸກ ສິມມາລາວົງ (Santisouk Simmalavong)",
+      "role": "Deputy Minister of Technology and Communications",
+      "venue": "National workshop on protection of children from all forms of online harm",
+      "citations": [
+        "https://cawmc.mtc.gov.la/cawmc/backend/web/index.php?id=624&r=site%2Fdetail"
+      ],
+      "span": "Native article title, date and attributed minister paragraph",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "priority": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-PK-MOPA-NA-32-2-Q30",
+      "market": "PK",
+      "date": "2026-12-24",
+      "title": "Dr. Sharmila Faruqui · Online child exploitation and NCRC resources",
+      "summary": "Faruqui’s admitted starred question seeks government action on child online exploitation, NCRC resources and investigative authority, PECA prosecutions, protection policy coverage and prevention funding. The December 24 list is for the upcoming 32nd session. A sitting or reply has not been verified.",
+      "kind": "Question",
+      "stage": "Admitted starred question list (not a confirmed sitting or reply)",
+      "topic": "Online child exploitation and NCRC resources",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://mopa.gov.pk/SiteImage/Downloads/2nd%20Rota%20Day%2032nd%20Session.pdf#page=4",
+      "speaker": "Dr. Sharmila Faruqui",
+      "role": "Member of National Assembly",
+      "office": "National Assembly of Pakistan",
+      "priority": true,
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/2nd%20Rota%20Day%2032nd%20Session.pdf#page=4",
+      "citations": [
+        "https://mopa.gov.pk/SiteImage/Downloads/2nd%20Rota%20Day%2032nd%20Session.pdf#page=4"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-PK-MOPA-NA-31-8-Q217",
+      "market": "PK",
+      "date": "2026-11-16",
+      "title": "Dr. Sharmila Faruqui · PECA content-removal powers and press freedom",
+      "summary": "Faruqui’s admitted starred question scrutinizes PECA content-removal and penalty powers in relation to press freedom. It requests journalist prosecution and media-blocking figures, press-safety funding and possible repeal or audit of punitive provisions. This source contains the question only.",
+      "kind": "Question",
+      "stage": "Admitted starred question list (not a confirmed sitting or reply)",
+      "topic": "PECA content-removal powers and press freedom",
+      "issue": "Social media regulation",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://mopa.gov.pk/SiteImage/Downloads/8th%20Rota%20Day.pdf#page=6",
+      "speaker": "Dr. Sharmila Faruqui",
+      "role": "Member of National Assembly",
+      "office": "National Assembly of Pakistan",
+      "priority": true,
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/8th%20Rota%20Day.pdf#page=6",
+      "citations": [
+        "https://mopa.gov.pk/SiteImage/Downloads/8th%20Rota%20Day.pdf#page=6"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-PK-MOPA-NA-30-8-Q219",
+      "market": "PK",
+      "date": "2026-09-17",
+      "title": "Syeda Amnah Batool · Protection from online exploitation",
+      "summary": "Batool’s admitted starred question calls for information on government protection of women and children from online exploitation, violence and trafficking. It asks for complaints data and whether district-level figures are kept for policy planning. This admitted-list source contains no reply.",
+      "kind": "Question",
+      "stage": "Admitted starred question list (not a confirmed sitting or reply)",
+      "topic": "Protection from online exploitation",
+      "issue": "Child online safety",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://mopa.gov.pk/SiteImage/Downloads/Starred%20Question8.pdf#page=7",
+      "speaker": "Syeda Amnah Batool",
+      "role": "Member of National Assembly",
+      "office": "National Assembly of Pakistan",
+      "priority": true,
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/Starred%20Question8.pdf#page=7",
+      "citations": [
+        "https://mopa.gov.pk/SiteImage/Downloads/Starred%20Question8.pdf#page=7"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-IN-PIB-2357322-VAISHNAW-DEEPFAKE-VERIFICATION",
+      "market": "IN",
+      "date": "2026-12-30",
+      "title": "Ashwini Vaishnaw · Platform responsibility for deepfake verification",
+      "summary": "India’s technology minister advocated independent platform verification of potentially harmful deepfakes and prioritizing citizen safety over commercial interests. The ministry’s December 30 release links his remarks to proposed synthetic-content safeguards under its December 24 online safety consultation. It reports an interview, not an enacted obligation.",
+      "kind": "Statement",
+      "stage": "Ministerial policy position reported by ministry",
+      "topic": "Deepfake verification",
+      "issue": "Synthetic information and platform accountability",
+      "sectors": [
+        "General / other",
+        "Social media"
+      ],
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357322&lang=2&reg=48",
+      "speaker": "Ashwini Vaishnaw",
+      "role": "Union Minister of Electronics and Information Technology",
+      "office": "Ministry of Electronics and Information Technology",
+      "priority": true,
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357322&lang=2&reg=48",
+      "citations": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357322&lang=2&reg=48"
+      ],
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20250430-VIRAL-CHALLENGES",
+      "market": "MX",
+      "date": "2025-04-30",
+      "title": "Mexico recommends child safety measures for viral social media challenges",
+      "summary": "SSPC warned that some viral social media challenges endanger children and can be supported by monetizing content creators. It recommended age-appropriate parental controls, time limits, digital literacy and avoiding circulation of inappropriate material. The advisory is not a provider obligation.",
+      "kind": "Guidance",
+      "stage": "Nonbinding public guidance",
+      "topic": "Dangerous viral challenges and child safety",
+      "issue": "Dangerous viral challenges and child safety",
+      "sectors": [
+        "Social media"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-ante-retos-virales-en-redes-sociales?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-ante-retos-virales-en-redes-sociales?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Government institution",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-ante-retos-virales-en-redes-sociales?idiom=es"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20250829-GAMING-CONTROLS",
+      "market": "MX",
+      "date": "2025-08-29",
+      "title": "Mexico recommends age-appropriate gaming and parental controls",
+      "summary": "SSPC recommended age-appropriate games, clear playing schedules, parental controls, monitoring online interactions, two-step authentication and protecting children’s personal information. It advised avoiding screens for children under two. The guidance imposes no platform ban or new legal duty.",
+      "kind": "Guidance",
+      "stage": "Nonbinding public guidance",
+      "topic": "Child gaming safety, International Video Game Day, Comunicado 170",
+      "issue": "Child gaming safety, International Video Game Day, Comunicado 170",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/la-sspc-emite-recomendaciones-para-promover-el-uso-seguro-y-responsable-de-videojuegos?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/la-sspc-emite-recomendaciones-para-promover-el-uso-seguro-y-responsable-de-videojuegos?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Government institution",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/la-sspc-emite-recomendaciones-para-promover-el-uso-seguro-y-responsable-de-videojuegos?idiom=es"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20260423-GIRLS-DIGITAL",
+      "market": "MX",
+      "date": "2026-04-23",
+      "title": "Mexico links girls’ digital inclusion to age-appropriate safeguards",
+      "summary": "SSPC called for safe and inclusive participation by girls in technology. Its nonbinding parental guidance recommends privacy settings and controls suited to age, reporting channels for online risks, personal-data protection, and supported digital exploration rather than blanket exclusion.",
+      "kind": "Guidance",
+      "stage": "Nonbinding public guidance",
+      "topic": "Girls in ICT Day child digital inclusion",
+      "issue": "Girls in ICT Day child digital inclusion",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/la-sspc-brinda-recomendaciones-para-impulsar-la-participacion-segura-de-las-ninas-en-el-entorno-digital?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/la-sspc-brinda-recomendaciones-para-impulsar-la-participacion-segura-de-las-ninas-en-el-entorno-digital?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Government institution",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/la-sspc-brinda-recomendaciones-para-impulsar-la-participacion-segura-de-las-ninas-en-el-entorno-digital?idiom=es"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20260912-CYBERBULLYING",
+      "market": "MX",
+      "date": "2026-09-12",
+      "title": "Mexico issues cyberbullying prevention guidance for games and social platforms",
+      "summary": "SSPC highlighted cyberbullying across games, social media and messaging services. Its guidance recommends age-appropriate boundaries, protecting personal information, supporting children in reporting harm and preserving incident evidence. This is nonbinding family and school guidance.",
+      "kind": "Guidance",
+      "stage": "Nonbinding public guidance",
+      "topic": "Back-to-school child cyberbullying prevention",
+      "issue": "Back-to-school child cyberbullying prevention",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-prevenir-el-ciberacoso-durante-el-regreso-a-clases?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-prevenir-el-ciberacoso-durante-el-regreso-a-clases?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Government institution",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-prevenir-el-ciberacoso-durante-el-regreso-a-clases?idiom=es"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20250905-AI-IMPERSONATION",
+      "market": "MX",
+      "date": "2025-09-05",
+      "title": "Mexico recommends reporting AI-generated official impersonation to platforms",
+      "summary": "SSPC identified synthetic videos falsely impersonating public officials for investment fraud. It urged people to report such material through social networks so platforms can identify and remove false or malicious content. This is advice, not a statutory removal mandate.",
+      "kind": "Guidance",
+      "stage": "Nonbinding public guidance",
+      "topic": "AI-generated impersonation and user reporting",
+      "issue": "AI-generated impersonation and user reporting",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-evitar-fraudes-relacionados-con-videos-hechos-con-inteligencia-artificial?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-evitar-fraudes-relacionados-con-videos-hechos-con-inteligencia-artificial?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Government institution",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-evitar-fraudes-relacionados-con-videos-hechos-con-inteligencia-artificial?idiom=es"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SSPC-20260808-CHAVEZ-OVERSIGHT",
+      "market": "MX",
+      "date": "2026-08-08",
+      "title": "Mexican security director describes social-media monitoring and provider information requests",
+      "summary": "Cybercrime Investigation Director Patricia Chávez Obregón said the SSPC monitors open sources and social media, requests provider information and files referrals with the federal prosecution service where sufficient evidence exists. She described AI-supported investigation under human supervision, not new statutory powers.",
+      "kind": "Statement",
+      "stage": "Official government operational statement",
+      "topic": "Conference IA y seguridad ciudadana, provider information and human supervision",
+      "issue": "Conference IA y seguridad ciudadana, provider information and human supervision",
+      "sectors": [
+        "Social media",
+        "General / other"
+      ],
+      "url": "https://www.gob.mx/sspc/prensa/sspc-expone-casos-de-exito-del-uso-de-inteligencia-artificial-en-investigacion-y-seguridad?idiom=es",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-expone-casos-de-exito-del-uso-de-inteligencia-artificial-en-investigacion-y-seguridad?idiom=es",
+      "venue": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "role": "Director General of Cybercrime Investigation, SSPC",
+      "office": "Secretaría de Seguridad y Protección Ciudadana (SSPC)",
+      "citations": [
+        "https://www.gob.mx/sspc/prensa/sspc-expone-casos-de-exito-del-uso-de-inteligencia-artificial-en-investigacion-y-seguridad?idiom=es"
+      ],
+      "priority": false,
+      "speaker": "Patricia Chávez Obregón",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-SEP-20250530-SCHOOL-GROOMING",
+      "market": "MX",
+      "date": "2025-05-30",
+      "title": "Mexico gazettes school safeguarding rules addressing online grooming",
+      "summary": "Agreement 17/05/25 requires local education authorities to establish or harmonize sexual-violence safeguarding protocols. Its online grooming definition includes social networks, chat rooms and video games. Gazetted May 30 and effective May 31, 2025, these are school safeguards rather than platform duties.",
+      "kind": "Policy",
+      "stage": "Published binding school safeguarding agreement",
+      "topic": "DOF Agreement 17/05/25, transitory Arts. 1-2 and annex digital violence",
+      "issue": "DOF Agreement 17/05/25, transitory Arts. 1-2 and annex digital violence",
+      "sectors": [
+        "Video games",
+        "Social media"
+      ],
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5758814",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5758814",
+      "venue": "Secretaría de Educación Pública",
+      "role": "Federal education ministry",
+      "office": "Secretaría de Educación Pública",
+      "citations": [
+        "https://sidof.segob.gob.mx/notas/docFuente/5758814",
+        "https://sidof.segob.gob.mx/notas/5758814"
+      ],
+      "priority": false,
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-MX-CDMX-20251205-ROBLOX-MOTION",
+      "market": "MX",
+      "date": "2025-12-05",
+      "title": "Mexico City Congress urges federal Roblox safety awareness campaign",
+      "summary": "The Mexico City Congress reported urging the federal government to coordinate an urgent parental-awareness campaign on online games, explicitly mentioning Roblox. Deputy Laura Alejandra Álvarez Soto highlighted manipulation, harassment, mental health and privacy risks. This is a local congressional exhortation, not a ban.",
+      "kind": "Statement",
+      "stage": "Local congressional nonbinding exhortation reported",
+      "topic": "Mexico City Congress official press report of adopted exhortation",
+      "issue": "Mexico City Congress official press report of adopted exhortation",
+      "sectors": [
+        "Video games"
+      ],
+      "url": "https://www.congresocdmx.gob.mx/comsoc-solicitan-implementar-campana-prevencion-sobre-videojuegos-linea-6887-1.html",
+      "source": "https://www.congresocdmx.gob.mx/comsoc-solicitan-implementar-campana-prevencion-sobre-videojuegos-linea-6887-1.html",
+      "venue": "Congreso de la Ciudad de México",
+      "role": "Mexico City Congress deputy, PAN",
+      "office": "Congreso de la Ciudad de México",
+      "citations": [
+        "https://www.congresocdmx.gob.mx/comsoc-solicitan-implementar-campana-prevencion-sobre-videojuegos-linea-6887-1.html"
+      ],
+      "priority": false,
+      "speaker": "Laura Alejandra Álvarez Soto",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false,
+      "instrument": ""
+    },
+    {
+      "id": "P62-NL-2026Z07619-Q",
+      "market": "NL",
+      "date": "2026-04-10",
+      "title": "Zwinkels · EU social media minimum age",
+      "summary": "Asked how the cabinet would pursue a collective European minimum age of 15 for social media, coordinate with Greece, France and Spain, and implement privacy-friendly age verification under the DSA.",
+      "stage": "Parliamentary written question",
+      "topic": "EU social media minimum age",
+      "issue": "EU social media minimum age",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2f212b49-d1a5-4613-951d-449180198d54)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2f212b49-d1a5-4613-951d-449180198d54)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2f212b49-d1a5-4613-951d-449180198d54)/resource",
+        "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1968.html"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Zwinkels",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z07619",
+      "market": "NL",
+      "date": "2026-05-21",
+      "title": "W.J.M. Aerdts · EU social media minimum age",
+      "summary": "Preferred an EU-wide age 15 limit while services remain unsafe, cited April Telecom Council advocacy and ongoing legal research, and said Netherlands was exploring the EU age-verification app or alternatives. No enacted national ban was announced.",
+      "stage": "Parliamentary government response",
+      "topic": "EU social media minimum age",
+      "issue": "EU social media minimum age",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(12c29bcb-e58a-4f28-95b9-dab20c58ece4)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(12c29bcb-e58a-4f28-95b9-dab20c58ece4)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(12c29bcb-e58a-4f28-95b9-dab20c58ece4)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2f212b49-d1a5-4613-951d-449180198d54)/resource",
+        "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1968.html"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19020-Q",
+      "market": "NL",
+      "date": "2026-09-17",
+      "title": "Van den Berg · Safe alternative digital services for children",
+      "summary": "Asked how safe alternative digital services would be defined, whether the cabinet would develop them at European level, and how these plans related to the proposed social media minimum age.",
+      "stage": "Parliamentary written question",
+      "topic": "Safe alternative digital services for children",
+      "issue": "Safe alternative digital services for children",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(47e11617-f8b4-4489-8572-52400fa0a22f)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(47e11617-f8b4-4489-8572-52400fa0a22f)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(47e11617-f8b4-4489-8572-52400fa0a22f)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Van den Berg",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19020",
+      "market": "NL",
+      "date": "2026-11-02",
+      "title": "W.J.M. Aerdts · Safe alternative digital services for children",
+      "summary": "Said safe alternative services should avoid addictive design and harmful recommendation features. Cited the Dutch-Spanish non-paper and the proposed EU KIDS Act, explaining that the precise threshold for safe services still needed elaboration.",
+      "stage": "Parliamentary government response",
+      "topic": "Safe alternative digital services for children",
+      "issue": "Safe alternative digital services for children",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2ed66cfd-d098-45f4-88f6-600b7716c33a)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2ed66cfd-d098-45f4-88f6-600b7716c33a)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2ed66cfd-d098-45f4-88f6-600b7716c33a)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(47e11617-f8b4-4489-8572-52400fa0a22f)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z05473-Q",
+      "market": "NL",
+      "date": "2025-03-24",
+      "title": "B.C. Kathmann · Instagram teen account safeguards",
+      "summary": "Asked whether Instagram Teen Accounts adequately protected minors, citing reported risks of screen addiction, negative self-image and privacy, whether Meta should face consequences, and about digital age ratings.",
+      "stage": "Parliamentary written question",
+      "topic": "Instagram teen account safeguards",
+      "issue": "Instagram teen account safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f1786d56-6c76-44f0-8626-5e687138e97b)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f1786d56-6c76-44f0-8626-5e687138e97b)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f1786d56-6c76-44f0-8626-5e687138e97b)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z05473",
+      "market": "NL",
+      "date": "2025-08-11",
+      "title": "E. van Marum · Instagram teen account safeguards",
+      "summary": "Said Teen Accounts could help but were insufficient alone, since children often enter incorrect ages. Platforms should also address harmful content, contact and addictive design. DSA compliance findings remain with independent regulators and courts.",
+      "stage": "Parliamentary government response",
+      "topic": "Instagram teen account safeguards",
+      "issue": "Instagram teen account safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6120b2b5-0315-4765-a212-e6427b8179fa)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6120b2b5-0315-4765-a212-e6427b8179fa)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6120b2b5-0315-4765-a212-e6427b8179fa)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f1786d56-6c76-44f0-8626-5e687138e97b)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19030-Q",
+      "market": "NL",
+      "date": "2026-09-17",
+      "title": "Al Biyati · Parental responsibility for social media safeguards",
+      "summary": "Questioned government support for an EU social media age threshold, asking about parental responsibility, distinctions from television classification, and effects on access to political information.",
+      "stage": "Parliamentary written question",
+      "topic": "Parental responsibility for social media safeguards",
+      "issue": "Parental responsibility for social media safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0d490122-ed80-4376-a074-fb3149d42438)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0d490122-ed80-4376-a074-fb3149d42438)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0d490122-ed80-4376-a074-fb3149d42438)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Al Biyati",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19030",
+      "market": "NL",
+      "date": "2026-11-02",
+      "title": "W.J.M. Aerdts · Parental responsibility for social media safeguards",
+      "summary": "Said parents have responsibility but platforms must also ensure a safe environment. Cited 2025 screen-use guidance and a parental awareness campaign. The cabinet position supported stronger safety protections rather than assigning responsibility solely to parents.",
+      "stage": "Parliamentary government response",
+      "topic": "Parental responsibility for social media safeguards",
+      "issue": "Parental responsibility for social media safeguards",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(74a5becd-be74-4ff8-aff5-bbd4ebece349)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(74a5becd-be74-4ff8-aff5-bbd4ebece349)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(74a5becd-be74-4ff8-aff5-bbd4ebece349)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0d490122-ed80-4376-a074-fb3149d42438)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19694-Q",
+      "market": "NL",
+      "date": "2026-09-23",
+      "title": "Keijzer · Age verification proportionality and privacy",
+      "summary": "Asked whether scientific evidence justified a European minimum age and age verification, including researchers’ concerns about privacy, cybersecurity, exclusion and less intrusive alternatives.",
+      "stage": "Parliamentary written question",
+      "topic": "Age verification proportionality and privacy",
+      "issue": "Age verification proportionality and privacy",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2886cb63-eccc-4b20-880b-76ab629488c0)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2886cb63-eccc-4b20-880b-76ab629488c0)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2886cb63-eccc-4b20-880b-76ab629488c0)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Keijzer",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z19694",
+      "market": "NL",
+      "date": "2026-11-02",
+      "title": "W.J.M. Aerdts · Age verification proportionality and privacy",
+      "summary": "Said researchers’ objections were considered and age checks must be tested for suitability, necessity and proportionality. Digital services should remove harmful algorithms and addictive features, while the proposed EU KIDS Act would address safe design.",
+      "stage": "Parliamentary government response",
+      "topic": "Age verification proportionality and privacy",
+      "issue": "Age verification proportionality and privacy",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(da0388c1-61b5-41be-bc49-ce0b6ad84a25)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(da0388c1-61b5-41be-bc49-ce0b6ad84a25)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(da0388c1-61b5-41be-bc49-ce0b6ad84a25)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2886cb63-eccc-4b20-880b-76ab629488c0)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z00464-Q",
+      "market": "NL",
+      "date": "2026-01-14",
+      "title": "El Boujdaini · Grok AI sexual deepfakes and platform duties",
+      "summary": "With Van der Werf, asked about alleged AI-generated sexual deepfakes harming minors, DSA safety and reporting obligations, and Dutch cooperation with EU and other regulators.",
+      "stage": "Parliamentary written question",
+      "topic": "Grok AI sexual deepfakes and platform duties",
+      "issue": "Grok AI sexual deepfakes and platform duties",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(09940c2a-b5b2-498a-9383-43662ab4fbd1)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(09940c2a-b5b2-498a-9383-43662ab4fbd1)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(09940c2a-b5b2-498a-9383-43662ab4fbd1)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "El Boujdaini",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z00464",
+      "market": "NL",
+      "date": "2026-03-17",
+      "title": "Van Weel · Grok AI sexual deepfakes and platform duties",
+      "summary": "Jointly with Aerdts, condemned harmful AI-generated sexual images and said X must assess and mitigate risks under the DSA. EU Commission leads the platform investigation. Netherlands can alert regulators but cannot direct independent enforcement.",
+      "stage": "Parliamentary government response",
+      "topic": "Grok AI sexual deepfakes and platform duties",
+      "issue": "Grok AI sexual deepfakes and platform duties",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f3919349-bdd3-4008-be1d-3b6a64e2486f)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f3919349-bdd3-4008-be1d-3b6a64e2486f)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f3919349-bdd3-4008-be1d-3b6a64e2486f)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(09940c2a-b5b2-498a-9383-43662ab4fbd1)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "Van Weel",
+      "office": "Minister of Justice and Security, jointly with State Secretary Aerdts of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z00696-Q",
+      "market": "NL",
+      "date": "2026-01-16",
+      "title": "B.C. Kathmann · Grok and proposed prohibition of nudify applications",
+      "summary": "Asked whether Grok and nudify tools could be prohibited, what government meetings with the prosecutor had considered, and whether X and xAI were acting responsibly.",
+      "stage": "Parliamentary written question",
+      "topic": "Grok and proposed prohibition of nudify applications",
+      "issue": "Grok and proposed prohibition of nudify applications",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b463be64-0c85-487d-8f7e-7fe041e8c4e3)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b463be64-0c85-487d-8f7e-7fe041e8c4e3)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b463be64-0c85-487d-8f7e-7fe041e8c4e3)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2026Z00696",
+      "market": "NL",
+      "date": "2026-03-17",
+      "title": "Van Weel · Grok and proposed prohibition of nudify applications",
+      "summary": "Jointly with Aerdts, explained government was examining the desirability and feasibility of banning provision of nudify applications nationally or at EU level, with further study needed. Existing criminal law and EU DSA investigation were distinct from a new product ban.",
+      "stage": "Parliamentary government response",
+      "topic": "Grok and proposed prohibition of nudify applications",
+      "issue": "Grok and proposed prohibition of nudify applications",
+      "sectors": [
+        "Social media",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2c2d8911-337d-43e4-88ea-1c360c27b827)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2c2d8911-337d-43e4-88ea-1c360c27b827)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2c2d8911-337d-43e4-88ea-1c360c27b827)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b463be64-0c85-487d-8f7e-7fe041e8c4e3)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "Van Weel",
+      "office": "Minister of Justice and Security, jointly with State Secretary Aerdts of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z18680-Q",
+      "market": "NL",
+      "date": "2025-10-03",
+      "title": "B.C. Kathmann · Meta recommender systems and DSA judicial enforcement",
+      "summary": "Asked whether Dutch court findings regarding Meta’s recommendation systems should be pursued as a European standard, whether regulators should act, and how authorities and civil society could enforce compliance.",
+      "stage": "Parliamentary written question",
+      "topic": "Meta recommender systems and DSA judicial enforcement",
+      "issue": "Meta recommender systems and DSA judicial enforcement",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(1915c7ee-859c-4d02-aaa3-a04db38fa697)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(1915c7ee-859c-4d02-aaa3-a04db38fa697)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(1915c7ee-859c-4d02-aaa3-a04db38fa697)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z18680",
+      "market": "NL",
+      "date": "2025-11-18",
+      "title": "Karremans · Meta recommender systems and DSA judicial enforcement",
+      "summary": "Jointly with Van Marum, said the ruling interpreted existing DSA norms, not a stricter Dutch standard. Noted Meta had appealed, and said civil and public enforcement are complementary. No proposal for a tougher EU standard was announced.",
+      "stage": "Parliamentary government response",
+      "topic": "Meta recommender systems and DSA judicial enforcement",
+      "issue": "Meta recommender systems and DSA judicial enforcement",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0479f2d5-384a-4bc7-92de-401855b4bc13)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0479f2d5-384a-4bc7-92de-401855b4bc13)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0479f2d5-384a-4bc7-92de-401855b4bc13)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(1915c7ee-859c-4d02-aaa3-a04db38fa697)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "Karremans",
+      "office": "Minister of Economic Affairs, jointly with State Secretary Van Marum of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z18301-Q",
+      "market": "NL",
+      "date": "2025-10-01",
+      "title": "B.C. Kathmann · TikTok recommender algorithms and moderation",
+      "summary": "Asked whether TikTok recommendation systems favor extremist content, whether large platforms need adequate local-language moderation teams, and how creator donations affect electoral integrity.",
+      "stage": "Parliamentary written question",
+      "topic": "TikTok recommender algorithms and moderation",
+      "issue": "TikTok recommender algorithms and moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6e0b5417-b82a-4b7c-b400-82b1229c3f90)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6e0b5417-b82a-4b7c-b400-82b1229c3f90)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6e0b5417-b82a-4b7c-b400-82b1229c3f90)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-2025Z18301",
+      "market": "NL",
+      "date": "2025-12-09",
+      "title": "E. van Marum · TikTok recommender algorithms and moderation",
+      "summary": "Jointly with three ministers, emphasized DSA systemic risk mitigation and reporting. Said local linguistic and cultural context matters for moderation, which can combine humans, automated systems and community notes. Cited TikTok’s reported Dutch-language moderation staffing without validating effectiveness.",
+      "stage": "Parliamentary government response",
+      "topic": "TikTok recommender algorithms and moderation",
+      "issue": "TikTok recommender algorithms and moderation",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dc607e14-dc26-43e4-94eb-516c567d5243)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dc607e14-dc26-43e4-94eb-516c567d5243)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dc607e14-dc26-43e4-94eb-516c567d5243)/resource",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6e0b5417-b82a-4b7c-b400-82b1229c3f90)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations, jointly with Ministers Rijkaart, Karremans and Van Oosten",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-AH-20252026-1803-Q",
+      "market": "NL",
+      "date": "2026-03-06",
+      "title": "Becker · AI chatbots simulating minors",
+      "summary": "With Martens and Rajkowski, asked if sexualized AI chatbots simulating children normalize abuse, whether current criminal law covers their creation, provision and use, and whether separate criminalization is warranted.",
+      "stage": "Parliamentary written question",
+      "topic": "AI chatbots simulating minors",
+      "issue": "AI chatbots simulating minors",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Becker",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-AH-20252026-1803",
+      "market": "NL",
+      "date": "2026-04-29",
+      "title": "Van Weel · AI chatbots simulating minors",
+      "summary": "Condemned the applications, but specified that creating, distributing or merely using such chatbots is not currently criminalized as such. Certain misuse may constitute offences under existing law. He did not currently intend separate criminalization.",
+      "stage": "Parliamentary government response",
+      "topic": "AI chatbots simulating minors",
+      "issue": "AI chatbots simulating minors",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "Van Weel",
+      "office": "Minister of Justice and Security",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-ZWINKELS-Q",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "Zwinkels · Roblox child safety oversight",
+      "summary": "Asked for stronger DSA enforcement, Dutch engagement on the Digital Fairness Act, investigation of gaming platforms and parental tools, and whether Roblox could face tighter regulation.",
+      "stage": "Parliamentary oral question",
+      "topic": "Roblox child safety oversight",
+      "issue": "Roblox child safety oversight",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Zwinkels",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-ZWINKELS",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "E. van Marum · Roblox child safety oversight",
+      "summary": "Van Marum said DSA Article 28 applies and ACM is independent. Commissioned a child-rights impact assessment for Roblox, expected in spring, with platform talks and reporting to parliament. He did not undertake to direct ACM or immediately seek VLOP designation.",
+      "stage": "Parliamentary government oral response",
+      "topic": "Roblox child safety oversight",
+      "issue": "Roblox child safety oversight",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-VDWERF-Q",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "Van der Werf · Gaming child safety and parental choices",
+      "summary": "Asked for immediate measures to protect children from unsafe contact on gaming platforms, expressing concern that research alone did not address parents’ concerns.",
+      "stage": "Parliamentary oral question",
+      "topic": "Gaming child safety and parental choices",
+      "issue": "Gaming child safety and parental choices",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Van der Werf",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-VDWERF",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "E. van Marum · Gaming child safety and parental choices",
+      "summary": "Van Marum referred to existing letters and said government could issue advisory social media ages but parents should primarily make the choice. The response did not announce a new gaming requirement.",
+      "stage": "Parliamentary government oral response",
+      "topic": "Gaming child safety and parental choices",
+      "issue": "Gaming child safety and parental choices",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-KATHMANN-Q",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "B.C. Kathmann · Child-safety research and stakeholder dialogue",
+      "summary": "Asked that government meet researchers ESET, HackShield and Offlimits and report back on work about children’s online experiences, including gaming platform safety.",
+      "stage": "Parliamentary oral question",
+      "topic": "Child-safety research and stakeholder dialogue",
+      "issue": "Child-safety research and stakeholder dialogue",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-KATHMANN",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "E. van Marum · Child-safety research and stakeholder dialogue",
+      "summary": "Van Marum expressed willingness to meet the researchers and examine possible measures that fit domestic and European legal frameworks. No specific new platform requirement was announced.",
+      "stage": "Parliamentary government oral response",
+      "topic": "Child-safety research and stakeholder dialogue",
+      "issue": "Child-safety research and stakeholder dialogue",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-WENDEL-Q",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "Wendel · Roblox immediate government intervention",
+      "summary": "Asked what the state secretary himself would do in the near term to make Roblox safer, including toward parents.",
+      "stage": "Parliamentary oral question",
+      "topic": "Roblox immediate government intervention",
+      "issue": "Roblox immediate government intervention",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Question",
+      "priority": false,
+      "speaker": "Wendel",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ROBLOX-20251216-WENDEL",
+      "market": "NL",
+      "date": "2025-12-16",
+      "title": "E. van Marum · Roblox immediate government intervention",
+      "summary": "Van Marum referred to the child-rights impact assessment, EU work on addictive content and algorithms, and the ability of people to notify ACM. He did not announce new enforcement powers.",
+      "stage": "Parliamentary government oral response",
+      "topic": "Roblox immediate government intervention",
+      "issue": "Roblox immediate government intervention",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "citations": [
+        "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(d983cc78-03a1-4c0f-a401-c2927eb4dbbd)/resource"
+      ],
+      "role": "Government respondent",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Response",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-26643-1284",
+      "market": "NL",
+      "date": "2025-02-19",
+      "title": "F.Z. Szabó · Online age verification policy and sectoral safeguards",
+      "summary": "Outlined proportionality, privacy, reliability and accessibility principles for age verification. Examined sector-specific measures for existing age-restricted activities, and evidence required before making social media age checks mandatory. Stated DSA-related guidance would be optional measures, not a blanket verification obligation.",
+      "stage": "Government policy letter",
+      "topic": "Online age verification policy and sectoral safeguards",
+      "issue": "Online age verification policy and sectoral safeguards",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0c5f0f3d-9952-4d87-9627-d763059cabfa)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0c5f0f3d-9952-4d87-9627-d763059cabfa)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0c5f0f3d-9952-4d87-9627-d763059cabfa)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "F.Z. Szabó",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-32793-848",
+      "market": "NL",
+      "date": "2025-06-17",
+      "title": "V.P.G. Karremans · Screen-use guidance and recommended social media age",
+      "summary": "Presented nonbinding health guidance recommending social media use from age 15 and separate guidance for communications platforms. Supported European cooperation on effective DSA implementation and age verification. Not an enacted social media access restriction.",
+      "stage": "Government health guidance",
+      "topic": "Screen-use guidance and recommended social media age",
+      "issue": "Screen-use guidance and recommended social media age",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(526b3b4f-8543-429c-a9ad-c03af174625e)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(526b3b4f-8543-429c-a9ad-c03af174625e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(526b3b4f-8543-429c-a9ad-c03af174625e)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Guidance",
+      "priority": false,
+      "speaker": "V.P.G. Karremans",
+      "office": "State Secretary of Health, Welfare and Sport",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-26643-1391",
+      "market": "NL",
+      "date": "2025-09-04",
+      "title": "E. van Marum · Child-rights impact assessments for Instagram, Snapchat and TikTok",
+      "summary": "Released child-rights impact assessments on Instagram, Snapchat and TikTok and announced future assessments of games and streaming services. Clarified assessments are voluntary, not a regulatory compliance determination, and used to inform dialogue and parental information.",
+      "stage": "Government statement",
+      "topic": "Child-rights impact assessments for Instagram, Snapchat and TikTok",
+      "issue": "Child-rights impact assessments for Instagram, Snapchat and TikTok",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e936159b-1d4e-4253-834d-c1c3193a6b0f)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e936159b-1d4e-4253-834d-c1c3193a6b0f)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e936159b-1d4e-4253-834d-c1c3193a6b0f)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-26643-1392",
+      "market": "NL",
+      "date": "2025-09-04",
+      "title": "E. van Marum · Online child-rights strategy",
+      "summary": "Presented a cross-government strategy to protect and empower children online. Priorities included stronger rules against harmful design, parental guidance, digital skills and cooperation. It was a policy strategy, not binding new platform duties.",
+      "stage": "Government policy strategy",
+      "topic": "Online child-rights strategy",
+      "issue": "Online child-rights strategy",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(c1b48ea9-cafe-485a-8f38-7e8deb92b402)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(c1b48ea9-cafe-485a-8f38-7e8deb92b402)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(c1b48ea9-cafe-485a-8f38-7e8deb92b402)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Policy",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-36719-3",
+      "market": "NL",
+      "date": "2025-12-19",
+      "title": "E. van Marum · Government response to online child-rights initiatives",
+      "summary": "Responded to Ceder and Six Dijkstra’s child-rights initiative and Van der Werf’s digital child law initiative. Discussed proportional age checks and the then absence of a statutory social media age limit. Government response to proposals, not passage of a law.",
+      "stage": "Government response to legislative initiatives",
+      "topic": "Government response to online child-rights initiatives",
+      "issue": "Government response to online child-rights initiatives",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ceb45f89-ef3d-4a92-aa6d-2a4014672b56)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ceb45f89-ef3d-4a92-aa6d-2a4014672b56)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ceb45f89-ef3d-4a92-aa6d-2a4014672b56)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "E. van Marum",
+      "office": "State Secretary of Interior and Kingdom Relations",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-22112-4435",
+      "market": "NL",
+      "date": "2026-09-11",
+      "title": "W.J.M. Aerdts · Dutch-Spanish non-paper supporting EU social media age limits",
+      "summary": "Released a joint non-paper with Spain supporting a statutory EU minimum age while social media remain unsafe. Recommended ex ante rights assessment, risk-based future-proof rules, harmonized enforceability, privacy-preserving age checks and broader policy tools. No new binding age threshold.",
+      "stage": "Government policy position",
+      "topic": "Dutch-Spanish non-paper supporting EU social media age limits",
+      "issue": "Dutch-Spanish non-paper supporting EU social media age limits",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(698a3d11-0fb2-49ae-90ab-95da75765e7e)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(698a3d11-0fb2-49ae-90ab-95da75765e7e)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(698a3d11-0fb2-49ae-90ab-95da75765e7e)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-22112-4439",
+      "market": "NL",
+      "date": "2026-09-11",
+      "title": "T.B.W. Berendsen · Dutch position on EU age-verification recommendation",
+      "summary": "Transmitted the government assessment of the Commission’s common age-verification framework recommendation, covering privacy-friendly interoperable verification and the EU age-verification blueprint. This is a government position on a recommendation rather than binding new Dutch duties.",
+      "stage": "Government legislative-policy assessment",
+      "topic": "Dutch position on EU age-verification recommendation",
+      "issue": "Dutch position on EU age-verification recommendation",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0f67a549-376c-48de-a4b1-31b9f52213f0)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0f67a549-376c-48de-a4b1-31b9f52213f0)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0f67a549-376c-48de-a4b1-31b9f52213f0)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "T.B.W. Berendsen",
+      "office": "Minister of Foreign Affairs (transmitted government assessment)",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-KST-26643-1567",
+      "market": "NL",
+      "date": "2026-10-05",
+      "title": "W.J.M. Aerdts · Updated online child-rights strategy",
+      "summary": "Outlined a conditional European minimum age of 15 for unsafe social media, privacy-preserving age assurance, design restrictions and assessments of Roblox, Fortnite and ChatGPT. Stated the EU’s end-2026 verification target was unrealistic in the Netherlands. Policy plans, not enacted duties.",
+      "stage": "Government policy strategy",
+      "topic": "Updated online child-rights strategy",
+      "issue": "Updated online child-rights strategy",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(3132e3fe-ed74-4541-bb18-6abb85413f13)/resource",
+      "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(3132e3fe-ed74-4541-bb18-6abb85413f13)/resource",
+      "citations": [
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(3132e3fe-ed74-4541-bb18-6abb85413f13)/resource"
+      ],
+      "role": "Government minister",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Policy",
+      "priority": false,
+      "speaker": "W.J.M. Aerdts",
+      "office": "State Secretary of Economic Affairs and Climate",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-26643-1297",
+      "market": "NL",
+      "date": "2025-03-04",
+      "title": "R.M. Dral · Platform harmful content and addictive algorithm agreements",
+      "summary": "Dral and Ceder’s motion, introduced February 20, was adopted March 4. Asked government to agree with platforms on removing harmful content and limiting addictive algorithms, with rules if agreements prove ineffective. Not binding new platform legislation.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "Platform harmful content and addictive algorithm agreements",
+      "issue": "Platform harmful content and addictive algorithm agreements",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(fb74cc6c-b183-4787-a2ac-ceabd4530097)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "R.M. Dral",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-26643-1302",
+      "market": "NL",
+      "date": "2025-03-04",
+      "title": "B.C. Kathmann · EU ban on addictive and polarizing social media design",
+      "summary": "Kathmann and co-signatories’ motion, introduced February 20, was adopted March 4. Urged the government to pursue a sweeping EU prohibition of addictive and polarizing social media design. Parliamentary request, not enacted prohibition.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "EU ban on addictive and polarizing social media design",
+      "issue": "EU ban on addictive and polarizing social media design",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(bcf68c1f-5094-4337-95a5-a283cb6f5c19)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-21501-33-1154",
+      "market": "NL",
+      "date": "2025-10-02",
+      "title": "D.G.M. Ceder · Age-verification coordination taskforce",
+      "summary": "Ceder and Six Dijkstra’s motion was adopted October 2. Requested an interdepartmental age-verification taskforce, privacy-friendly technical implementation and a clear timetable for legal embedding. This was a request to government, not an enacted age-verification requirement.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "Age-verification coordination taskforce",
+      "issue": "Age-verification coordination taskforce",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b5977f2a-91e0-400f-a771-59f83f6f64ca)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "D.G.M. Ceder",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-21501-33-1156",
+      "market": "NL",
+      "date": "2025-10-02",
+      "title": "J.P.S. Six Dijkstra · Platform cooperation with child-rights impact assessments",
+      "summary": "Six Dijkstra and co-signatories’ motion was adopted October 2. Requested naming and shaming large platforms that decline child-rights impact assessments and exploration of public recognition for cooperative firms. Not an enforcement order or mandatory assessment rule.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "Platform cooperation with child-rights impact assessments",
+      "issue": "Platform cooperation with child-rights impact assessments",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b59ee7b5-cb86-48ad-9461-fee64656bdea)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "J.P.S. Six Dijkstra",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-21501-33-1158",
+      "market": "NL",
+      "date": "2025-10-02",
+      "title": "B.C. Kathmann · Anti-radicalizing recommender algorithm restrictions",
+      "summary": "Kathmann and Timmermans’ motion was adopted October 2. Requested EU and Dutch prohibition of radicalizing algorithms based on online tracking or interaction, and sanctions for large platforms. A parliamentary request, not enacted law.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "Anti-radicalizing recommender algorithm restrictions",
+      "issue": "Anti-radicalizing recommender algorithm restrictions",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(16a9ae48-28a3-45dc-b894-0af2564b94b0)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "B.C. Kathmann",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-21501-33-1159",
+      "market": "NL",
+      "date": "2025-10-02",
+      "title": "D.J.H. van Dijk · Mandatory age checks across online services and app stores",
+      "summary": "Van Dijk and co-signatories’ motion seeking European age limits and mandatory verification across online services, including app-store-level checks, was rejected October 2. It did not become parliamentary policy or law.",
+      "stage": "Parliament motion rejected (nonbinding request)",
+      "topic": "Mandatory age checks across online services and app stores",
+      "issue": "Mandatory age checks across online services and app stores",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(439996ee-ccf2-4cc3-a9e7-2c4bc11dcb86)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "D.J.H. van Dijk",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-MOTION-37020-XIII-27",
+      "market": "NL",
+      "date": "2026-11-17",
+      "title": "D.G.M. Ceder · AI mental-health chatbot risks",
+      "summary": "Ceder’s motion was adopted November 17. Requested research on mental-support AI chatbots, emphasizing crisis advice and emotional dependence among minors and vulnerable people, with progress before the 2027 summer recess. Not a chatbot ban or binding rule.",
+      "stage": "Parliament motion adopted (nonbinding request)",
+      "topic": "AI mental-health chatbot risks",
+      "issue": "AI mental-health chatbot risks",
+      "sectors": [
+        "AI companions"
+      ],
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P18869&id=2026P18869",
+      "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P18869&id=2026P18869",
+      "citations": [
+        "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P18869&id=2026P18869",
+        "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dae12094-21ca-42e8-987c-069d251a34d7)/resource"
+      ],
+      "role": "Legislator",
+      "venue": "Tweede Kamer",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "D.G.M. Ceder",
+      "office": "Tweede Kamer member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-20250715-MINORS",
+      "market": "NL",
+      "date": "2025-07-15",
+      "title": "Dutch ACM encourages implementation of EU minors guidance",
+      "summary": "Highlighted DSA minors guidance on default privacy, unwanted contact, harmful content, cyberbullying and addictive design. Called on platforms to implement context-appropriate measures and noted continued oversight. Guidance recommendations do not create a separate Dutch statutory obligation.",
+      "stage": "Regulator guidance",
+      "topic": "Dutch ACM encourages implementation of EU minors guidance",
+      "issue": "Dutch ACM encourages implementation of EU minors guidance",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/acm-wijst-bedrijven-op-nieuwe-europese-richtlijnen-voor-bescherming-minderjarigen-online",
+      "url": "https://www.acm.nl/nl/publicaties/acm-wijst-bedrijven-op-nieuwe-europese-richtlijnen-voor-bescherming-minderjarigen-online",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/acm-wijst-bedrijven-op-nieuwe-europese-richtlijnen-voor-bescherming-minderjarigen-online"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Guidance",
+      "priority": false,
+      "speaker": "",
+      "office": "Digital Services Coordinator",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-SNAPCHAT-20250909",
+      "market": "NL",
+      "date": "2025-09-09",
+      "title": "Manon Leijten · Snapchat: Dutch DSA investigation into illegal product sales to minors",
+      "summary": "ACM opened a DSA investigation after a child smoking-prevention foundation requested enforcement concerning illegal vape sales to minors on Snapchat. Leijten cited sufficient grounds for examination. No breach determination, fine or access block was announced.",
+      "stage": "Formal regulator investigation opened",
+      "topic": "Snapchat: Dutch DSA investigation into illegal product sales to minors",
+      "issue": "Snapchat: Dutch DSA investigation into illegal product sales to minors",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen",
+      "url": "https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen"
+      ],
+      "role": "Regulator",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Enforcement",
+      "priority": true,
+      "speaker": "Manon Leijten",
+      "office": "ACM board member",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-SNAPCHAT-20260326-JOIN",
+      "market": "NL",
+      "date": "2026-03-26",
+      "title": "Dutch Snapchat investigation joins broader EU inquiry",
+      "summary": "ACM confirmed its September 2025 vape-sales inquiry became part of the Commission-led Snapchat DSA investigation, including age estimation, privacy and safety settings, harmful contacts and illegal-content reporting. One joined procedural investigation, not a second national sanction.",
+      "stage": "Regulator investigation coordination",
+      "topic": "Dutch Snapchat investigation joins broader EU inquiry",
+      "issue": "Dutch Snapchat investigation joins broader EU inquiry",
+      "sectors": [
+        "Social media"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/europese-commissie-en-acm-bundelen-krachten-bij-onderzoek-naar-snapchat",
+      "url": "https://www.acm.nl/nl/publicaties/europese-commissie-en-acm-bundelen-krachten-bij-onderzoek-naar-snapchat",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/europese-commissie-en-acm-bundelen-krachten-bij-onderzoek-naar-snapchat",
+        "https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Milestone",
+      "priority": false,
+      "speaker": "",
+      "office": "Digital Services Coordinator",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-20260310-PRI",
+      "market": "NL",
+      "date": "2026-03-10",
+      "title": "Dutch digital economy supervision priorities",
+      "summary": "ACM set 2026 supervisory priorities including child protection on Snapchat and Roblox, hosting-service illegal-content reporting and particular scrutiny of deceptive or dark-pattern practices in gaming. Announces supervisory focus, not a finding of breach.",
+      "stage": "Regulator priorities",
+      "topic": "Dutch digital economy supervision priorities",
+      "issue": "Dutch digital economy supervision priorities",
+      "sectors": [
+        "Social media",
+        "Video games"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/speerpunten-van-het-acm-toezicht-op-de-digitale-economie-2026",
+      "url": "https://www.acm.nl/nl/publicaties/speerpunten-van-het-acm-toezicht-op-de-digitale-economie-2026",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/speerpunten-van-het-acm-toezicht-op-de-digitale-economie-2026"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "",
+      "office": "Digital Services Coordinator",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-20261002-UHT",
+      "market": "NL",
+      "date": "2026-10-02",
+      "title": "ACM assessment of proposed DSA implementing law amendments",
+      "summary": "ACM assessed draft changes to its DSA powers, including interagency information sharing and anonymous platform visits. Found the proposed text enforceable subject to limitations on covert platform access. Draft assessment, not enactment or a new enforcement action.",
+      "stage": "Regulator draft law assessment",
+      "topic": "ACM assessment of proposed DSA implementing law amendments",
+      "issue": "ACM assessment of proposed DSA implementing law amendments",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening/dsa",
+      "url": "https://www.acm.nl/nl/publicaties/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening/dsa",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening/dsa",
+        "https://www.acm.nl/system/files/documents/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening-dsa.pdf"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "",
+      "office": "Digital Services Coordinator",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-20261026-ROBLOX-WOO",
+      "market": "NL",
+      "date": "2026-10-26",
+      "title": "Roblox: ACM rejects disclosure request in ongoing investigation",
+      "summary": "ACM rejected a public information request covering ongoing Roblox DSA investigation documents. Identified 135 responsive records, one already public. The decision concerned disclosure, not a child-safety breach finding, penalty or closure of the investigation.",
+      "stage": "Procedural disclosure decision",
+      "topic": "Roblox: ACM rejects disclosure request in ongoing investigation",
+      "issue": "Roblox: ACM rejects disclosure request in ongoing investigation",
+      "sectors": [
+        "Video games"
+      ],
+      "source": "https://www.acm.nl/system/files/documents/woo-besluit-roblox.pdf",
+      "url": "https://www.acm.nl/system/files/documents/woo-besluit-roblox.pdf",
+      "citations": [
+        "https://www.acm.nl/system/files/documents/woo-besluit-roblox.pdf",
+        "https://www.acm.nl/nl/publicaties/woo-besluit-met-betrekking-tot-roblox"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Milestone",
+      "priority": false,
+      "speaker": "",
+      "office": "Digital Services Coordinator",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-DSA-CHAMBER-20261111",
+      "market": "NL",
+      "date": "2026-11-11",
+      "title": "Dutch DSA Chamber coordinates child safety and generative AI oversight",
+      "summary": "The 12-authority chamber discussed coordinated action on nudify tools, platforms hosting sexual abuse content and practical restrictions on age-verification research. Prioritized minors, e-commerce and severe illegal content in 2027. This was a cooperative oversight discussion, not new regulation.",
+      "stage": "Regulator coordination meeting",
+      "topic": "Dutch DSA Chamber coordinates child safety and generative AI oversight",
+      "issue": "Dutch DSA Chamber coordinates child safety and generative AI oversight",
+      "sectors": [
+        "Social media",
+        "Video games",
+        "AI companions"
+      ],
+      "source": "https://www.acm.nl/nl/publicaties/beknopte-weergave-gespreksonderwerpen-dsa-kamer-11-november-2026",
+      "url": "https://www.acm.nl/nl/publicaties/beknopte-weergave-gespreksonderwerpen-dsa-kamer-11-november-2026",
+      "citations": [
+        "https://www.acm.nl/nl/publicaties/beknopte-weergave-gespreksonderwerpen-dsa-kamer-11-november-2026"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Statement",
+      "priority": false,
+      "speaker": "",
+      "office": "Dutch DSA Chamber (12 cooperating authorities)",
+      "instrument": "",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
+    },
+    {
+      "id": "P62-NL-ACM-AP-CHATBOT-20261130",
+      "market": "NL",
+      "date": "2026-11-30",
+      "title": "Draft guidance for public and customer-service chatbots",
+      "summary": "Dutch consumer and data protection regulators opened consultation on draft chatbot guidance: disclosure of automation, accessibility, accurate information, effective human assistance and recurring risk monitoring. Responses due January 11, 2027. Draft guidance, not a chatbot-specific law.",
+      "stage": "Draft regulator guidance consultation",
+      "topic": "Draft guidance for public and customer-service chatbots",
+      "issue": "Draft guidance for public and customer-service chatbots",
+      "sectors": [
+        "General / other"
+      ],
+      "source": "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf",
+      "url": "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf",
+      "citations": [
+        "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf",
+        "https://www.acm.nl/nl/publicaties/leidraad-chatbots-voor-burger-en-klantcontact"
+      ],
+      "role": "Institution",
+      "venue": "Autoriteit Consument & Markt",
+      "span": "Original source reviewed; historical backfill.",
+      "kind": "Consultation",
+      "priority": false,
+      "speaker": "",
+      "office": "ACM and Dutch Data Protection Authority",
+      "instrument": "",
+      "deadline": "2027-01-11",
+      "origin": "Historical review · exact official original body",
+      "historical_not_new": true,
+      "alert": false
     }
   ],
   "politics": {
@@ -90027,6 +92369,406 @@
       "text": "A signed nine-agency joint decision assigns Komdigi to strengthen digital literacy, electronic service provider compliance with existing child protection obligations and online child-content supervision. Other agencies coordinate prevention, complaints and responses. Effective March 5, no new platform-specific requirement.",
       "source": "https://jdih-ujicoba.komdigi.go.id/produk_hukum/unduh/id/1016/t/keputusan+menteri+komunikasi+dan+digital+nomor+103+tahun+2026",
       "basis": "Historical review · exact official original body"
+    },
+    "P62-SA-SDAIA-20260201-RISK-WORKSHOP": {
+      "text": "SDAIA discussed preparedness for critical and high AI risks with more than 23 government bodies, including lifecycle responsibilities, oversight, safety reports and regulatory experimentation. This was an official workshop describing emerging policy areas, not new binding obligations.",
+      "source": "https://www.spa.gov.sa/N2502719",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-SA-ISTITLAA-20261208-RESPONSIBLE-AI-RESULTS": {
+      "text": "Istitlaa reported that the Responsible AI Policy draft results report was among 24 consultation results published during November 2026. The announcement does not establish which feedback or amendments were specific to the draft or confirm final adoption.",
+      "source": "https://www.spa.gov.sa/N2746030",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-18478": {
+      "text": "Called for police investigation of reported online sexual harassment involving children, proactive MCMC action against unlawful accounts and content, and stronger platform safeguards. This was a commissioner’s recommendation, not a platform order.",
+      "source": "https://suhakam.org.my/2025/06/kenyataan-media-no-28-2025-occ_kanak-kanak-wajib-dilindungi-daripada-eksploitasi-di-media-sosial/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-18622": {
+      "text": "Proposed a nationwide multilingual anti-bullying portal with anonymous reporting, accessibility features and links to social media takedown requests and authorities including MCMC, police and schools. This proposal was not an adopted portal requirement.",
+      "source": "https://suhakam.org.my/2025/08/media-statement-no-35-2025-occ_bullying-is-a-violation-of-childrens-rights-occ-urges-stronger-action-in-schools/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-18626": {
+      "text": "Urged Facebook, Instagram and TikTok to update standards and proactively flag or remove content disclosing identities of children involved in court proceedings under Child Act section 15. This is an independent body recommendation, not an imposed order.",
+      "source": "https://suhakam.org.my/wp-json/wp/v2/posts/18626",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-19167": {
+      "text": "Welcomed deemed licensing of large social media and messaging providers under CMA section 46A from January 1, 2026. Called for safe defaults, age-appropriate safeguards, moderation and effective reporting and remedies. This is an independent body position.",
+      "source": "https://suhakam.org.my/2025/12/media-statement-no-57-occ-calls-for-enhanced-platform-responsibility-to-ensure-childrens-online-safety/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-19484": {
+      "text": "SUHAKAM and the All-Party Parliamentary Group on Children’s Rights called for a moratorium on the use of security detention for children targeted through gaming and social media, urging protection and rehabilitation under child justice safeguards. This was advocacy, not a new rule.",
+      "source": "https://suhakam.org.my/2026/03/joint-press-statement-suhakam-apgmm-cr-children-exploited-online-for-terrorism-should-not-be-detained-under-sosma-but-provided-appropriate-protetion-and-intervention/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-19528": {
+      "text": "Called for review of Communications and Multimedia Act section 233 and restraint in criminal action for nonviolent online expression following a reported TikTok user arrest. Advocated legality, necessity, proportionality and due process. This was not a court finding.",
+      "source": "https://suhakam.org.my/2026/04/media-statement-no-19-2026_suhakam-calls-for-restraint-and-review-of-laws-following-arrest-of-social-media-user/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-19722": {
+      "text": "Called for proportionate enforcement of existing laws against online hate and harassment, stronger digital safety measures and platform participation in digital literacy. This was an independent commission recommendation, not an enforcement decision.",
+      "source": "https://suhakam.org.my/2026/06/media-statement-no-37-2026_suhakam-calls-for-stronger-measures-against-online-hate-cyberbullying-and-incitement-to-violence/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-19868": {
+      "text": "Citing PISA 2025 results showing 5% of Malaysian students reported hurtful online postings without consent, compared with 3% across OECD countries, the commissioners urged safe reporting, protection from retaliation and cooperation with digital stakeholders. Not a new platform obligation.",
+      "source": "https://suhakam.org.my/2026/09/occ-media-statement-no-53-2026_pisa-2025-findings-on-bullying_childrens-safety-dignity-and-wellbeing-must-be-prioritise/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-20120": {
+      "text": "Following an October 15 parliamentary committee briefing, SUHAKAM recommended stronger platform self-regulation against discriminatory portrayals, victim-blaming and normalization of gender-based violence, with expression safeguards. This was a collective commission statement and nonbinding recommendation.",
+      "source": "https://suhakam.org.my/2026/10/media-statement-no-72-2026_suhakam-calls-for-legal-recognition-of-femicide-and-stronger-action-to-end-gender-based-violence/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MY-SUHAKAM-WP-20291": {
+      "text": "SUHAKAM reported lodging police reports of online attacks and planned referral to MCMC, calling for investigation of online sexual threats and platform cooperation while protecting evidence and privacy. No sanction was confirmed.",
+      "source": "https://suhakam.org.my/2026/12/media-statement-no-88-2026_suhakam-calls-for-compassion-and-respect-amid-rising-online-hostility/",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-TH-HOUSE-RIA060-2569-RUDKLAO-20260915": {
+      "text": "A separate MP-sponsored Penal Code amendment would criminalize grooming, inappropriate sexual communication, sextortion and repeated stalking or bullying, including computer-mediated conduct. Parliament consulted May 27 to July 10 and posted its impact report September 15. Proposed, not enacted.",
+      "source": "https://www.parliament.go.th/section77/manage/files/file_20260915094806_2_576.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "VN-DECISION-33-2026-HIGH-RISK-AI@2026-06-30": {
+      "text": "Decision 33 designates high-risk AI systems from August 15, 2026. Existing listed health, education and financial systems must comply before September 1, 2027, and other listed systems before March 1, 2027. Authorities may suspend or terminate systems posing serious harm during transition.",
+      "source": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/14/469951-1784024086_v1_1784024564_signed.pdf?download=1",
+      "basis": "Historical review · exact official original body"
+    },
+    "VN-DECISION-821-2026-PLATFORM-PROCEDURES@2026-04-10": {
+      "text": "Ministry Decision 821 revises social-network and G1 game licensing, G1 release decisions and provincial G2 to G4 game release-notification procedures. It repeals specified reissuance procedures, including social-network licenses and G1 game licenses and release decisions, under Decree 116.",
+      "source": "https://bvhttdl.gov.vn/uploads/pdf/2026/04/13/noi-dung-tthc.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "VN-DECISION-999-2026-TEMPORARY-PLATFORM-PROCEDURES@2026-05-04": {
+      "text": "Decision 999 places social-network license amendments and renewals and G1 game license renewals with provincial culture departments from June 1, 2026 through March 1, 2027. It temporarily repeals the administrative contact-information notification procedure for foreign cross-border information providers.",
+      "source": "https://bvhttdl.gov.vn/uploads/pdf/2026/05/07/qd-999.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "LA-MTC-CHILD-ONLINE-SAFETY-NAP-DRAFT@2025-09-08": {
+      "text": "Deputy Technology and Communications Minister Santisouk Simmalavong identified online grooming, cyberbullying and child sexual abuse material as causes of lasting harm at a national workshop informing the draft 2026 to 2030 violence against children action plan.",
+      "source": "https://cawmc.mtc.gov.la/cawmc/backend/web/index.php?id=624&r=site%2Fdetail",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-PK-MOPA-NA-32-2-Q30": {
+      "text": "Faruqui’s admitted starred question seeks government action on child online exploitation, NCRC resources and investigative authority, PECA prosecutions, protection policy coverage and prevention funding. The December 24 list is for the upcoming 32nd session. A sitting or reply has not been verified.",
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/2nd%20Rota%20Day%2032nd%20Session.pdf#page=4",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-PK-MOPA-NA-31-8-Q217": {
+      "text": "Faruqui’s admitted starred question scrutinizes PECA content-removal and penalty powers in relation to press freedom. It requests journalist prosecution and media-blocking figures, press-safety funding and possible repeal or audit of punitive provisions. This source contains the question only.",
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/8th%20Rota%20Day.pdf#page=6",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-PK-MOPA-NA-30-8-Q219": {
+      "text": "Batool’s admitted starred question calls for information on government protection of women and children from online exploitation, violence and trafficking. It asks for complaints data and whether district-level figures are kept for policy planning. This admitted-list source contains no reply.",
+      "source": "https://mopa.gov.pk/SiteImage/Downloads/Starred%20Question8.pdf#page=7",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-IN-PIB-2357322-VAISHNAW-DEEPFAKE-VERIFICATION": {
+      "text": "India’s technology minister advocated independent platform verification of potentially harmful deepfakes and prioritizing citizen safety over commercial interests. The ministry’s December 30 release links his remarks to proposed synthetic-content safeguards under its December 24 online safety consultation. It reports an interview, not an enacted obligation.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357322&lang=2&reg=48",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20250430-VIRAL-CHALLENGES": {
+      "text": "SSPC warned that some viral social media challenges endanger children and can be supported by monetizing content creators. It recommended age-appropriate parental controls, time limits, digital literacy and avoiding circulation of inappropriate material. The advisory is not a provider obligation.",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-ante-retos-virales-en-redes-sociales?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20250829-GAMING-CONTROLS": {
+      "text": "SSPC recommended age-appropriate games, clear playing schedules, parental controls, monitoring online interactions, two-step authentication and protecting children’s personal information. It advised avoiding screens for children under two. The guidance imposes no platform ban or new legal duty.",
+      "source": "https://www.gob.mx/sspc/prensa/la-sspc-emite-recomendaciones-para-promover-el-uso-seguro-y-responsable-de-videojuegos?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20260423-GIRLS-DIGITAL": {
+      "text": "SSPC called for safe and inclusive participation by girls in technology. Its nonbinding parental guidance recommends privacy settings and controls suited to age, reporting channels for online risks, personal-data protection, and supported digital exploration rather than blanket exclusion.",
+      "source": "https://www.gob.mx/sspc/prensa/la-sspc-brinda-recomendaciones-para-impulsar-la-participacion-segura-de-las-ninas-en-el-entorno-digital?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20260912-CYBERBULLYING": {
+      "text": "SSPC highlighted cyberbullying across games, social media and messaging services. Its guidance recommends age-appropriate boundaries, protecting personal information, supporting children in reporting harm and preserving incident evidence. This is nonbinding family and school guidance.",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-prevenir-el-ciberacoso-durante-el-regreso-a-clases?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20250905-AI-IMPERSONATION": {
+      "text": "SSPC identified synthetic videos falsely impersonating public officials for investment fraud. It urged people to report such material through social networks so platforms can identify and remove false or malicious content. This is advice, not a statutory removal mandate.",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-emite-recomendaciones-para-evitar-fraudes-relacionados-con-videos-hechos-con-inteligencia-artificial?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SSPC-20260808-CHAVEZ-OVERSIGHT": {
+      "text": "Cybercrime Investigation Director Patricia Chávez Obregón said the SSPC monitors open sources and social media, requests provider information and files referrals with the federal prosecution service where sufficient evidence exists. She described AI-supported investigation under human supervision, not new statutory powers.",
+      "source": "https://www.gob.mx/sspc/prensa/sspc-expone-casos-de-exito-del-uso-de-inteligencia-artificial-en-investigacion-y-seguridad?idiom=es",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-SEP-20250530-SCHOOL-GROOMING": {
+      "text": "Agreement 17/05/25 requires local education authorities to establish or harmonize sexual-violence safeguarding protocols. Its online grooming definition includes social networks, chat rooms and video games. Gazetted May 30 and effective May 31, 2025, these are school safeguards rather than platform duties.",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5758814",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-MX-CDMX-20251205-ROBLOX-MOTION": {
+      "text": "The Mexico City Congress reported urging the federal government to coordinate an urgent parental-awareness campaign on online games, explicitly mentioning Roblox. Deputy Laura Alejandra Álvarez Soto highlighted manipulation, harassment, mental health and privacy risks. This is a local congressional exhortation, not a ban.",
+      "source": "https://www.congresocdmx.gob.mx/comsoc-solicitan-implementar-campana-prevencion-sobre-videojuegos-linea-6887-1.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z07619-Q": {
+      "text": "Asked how the cabinet would pursue a collective European minimum age of 15 for social media, coordinate with Greece, France and Spain, and implement privacy-friendly age verification under the DSA.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2f212b49-d1a5-4613-951d-449180198d54)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z07619": {
+      "text": "Preferred an EU-wide age 15 limit while services remain unsafe, cited April Telecom Council advocacy and ongoing legal research, and said Netherlands was exploring the EU age-verification app or alternatives. No enacted national ban was announced.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(12c29bcb-e58a-4f28-95b9-dab20c58ece4)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19020-Q": {
+      "text": "Asked how safe alternative digital services would be defined, whether the cabinet would develop them at European level, and how these plans related to the proposed social media minimum age.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(47e11617-f8b4-4489-8572-52400fa0a22f)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19020": {
+      "text": "Said safe alternative services should avoid addictive design and harmful recommendation features. Cited the Dutch-Spanish non-paper and the proposed EU KIDS Act, explaining that the precise threshold for safe services still needed elaboration.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2ed66cfd-d098-45f4-88f6-600b7716c33a)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z05473-Q": {
+      "text": "Asked whether Instagram Teen Accounts adequately protected minors, citing reported risks of screen addiction, negative self-image and privacy, whether Meta should face consequences, and about digital age ratings.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f1786d56-6c76-44f0-8626-5e687138e97b)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z05473": {
+      "text": "Said Teen Accounts could help but were insufficient alone, since children often enter incorrect ages. Platforms should also address harmful content, contact and addictive design. DSA compliance findings remain with independent regulators and courts.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6120b2b5-0315-4765-a212-e6427b8179fa)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19030-Q": {
+      "text": "Questioned government support for an EU social media age threshold, asking about parental responsibility, distinctions from television classification, and effects on access to political information.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0d490122-ed80-4376-a074-fb3149d42438)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19030": {
+      "text": "Said parents have responsibility but platforms must also ensure a safe environment. Cited 2025 screen-use guidance and a parental awareness campaign. The cabinet position supported stronger safety protections rather than assigning responsibility solely to parents.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(74a5becd-be74-4ff8-aff5-bbd4ebece349)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19694-Q": {
+      "text": "Asked whether scientific evidence justified a European minimum age and age verification, including researchers’ concerns about privacy, cybersecurity, exclusion and less intrusive alternatives.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2886cb63-eccc-4b20-880b-76ab629488c0)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z19694": {
+      "text": "Said researchers’ objections were considered and age checks must be tested for suitability, necessity and proportionality. Digital services should remove harmful algorithms and addictive features, while the proposed EU KIDS Act would address safe design.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(da0388c1-61b5-41be-bc49-ce0b6ad84a25)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z00464-Q": {
+      "text": "With Van der Werf, asked about alleged AI-generated sexual deepfakes harming minors, DSA safety and reporting obligations, and Dutch cooperation with EU and other regulators.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(09940c2a-b5b2-498a-9383-43662ab4fbd1)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z00464": {
+      "text": "Jointly with Aerdts, condemned harmful AI-generated sexual images and said X must assess and mitigate risks under the DSA. EU Commission leads the platform investigation. Netherlands can alert regulators but cannot direct independent enforcement.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(f3919349-bdd3-4008-be1d-3b6a64e2486f)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z00696-Q": {
+      "text": "Asked whether Grok and nudify tools could be prohibited, what government meetings with the prosecutor had considered, and whether X and xAI were acting responsibly.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(b463be64-0c85-487d-8f7e-7fe041e8c4e3)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2026Z00696": {
+      "text": "Jointly with Aerdts, explained government was examining the desirability and feasibility of banning provision of nudify applications nationally or at EU level, with further study needed. Existing criminal law and EU DSA investigation were distinct from a new product ban.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(2c2d8911-337d-43e4-88ea-1c360c27b827)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z18680-Q": {
+      "text": "Asked whether Dutch court findings regarding Meta’s recommendation systems should be pursued as a European standard, whether regulators should act, and how authorities and civil society could enforce compliance.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(1915c7ee-859c-4d02-aaa3-a04db38fa697)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z18680": {
+      "text": "Jointly with Van Marum, said the ruling interpreted existing DSA norms, not a stricter Dutch standard. Noted Meta had appealed, and said civil and public enforcement are complementary. No proposal for a tougher EU standard was announced.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0479f2d5-384a-4bc7-92de-401855b4bc13)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z18301-Q": {
+      "text": "Asked whether TikTok recommendation systems favor extremist content, whether large platforms need adequate local-language moderation teams, and how creator donations affect electoral integrity.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(6e0b5417-b82a-4b7c-b400-82b1229c3f90)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-2025Z18301": {
+      "text": "Jointly with three ministers, emphasized DSA systemic risk mitigation and reporting. Said local linguistic and cultural context matters for moderation, which can combine humans, automated systems and community notes. Cited TikTok’s reported Dutch-language moderation staffing without validating effectiveness.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(dc607e14-dc26-43e4-94eb-516c567d5243)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-AH-20252026-1803-Q": {
+      "text": "With Martens and Rajkowski, asked if sexualized AI chatbots simulating children normalize abuse, whether current criminal law covers their creation, provision and use, and whether separate criminalization is warranted.",
+      "source": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-AH-20252026-1803": {
+      "text": "Condemned the applications, but specified that creating, distributing or merely using such chatbots is not currently criminalized as such. Certain misuse may constitute offences under existing law. He did not currently intend separate criminalization.",
+      "source": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1803.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-ZWINKELS-Q": {
+      "text": "Asked for stronger DSA enforcement, Dutch engagement on the Digital Fairness Act, investigation of gaming platforms and parental tools, and whether Roblox could face tighter regulation.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-ZWINKELS": {
+      "text": "Van Marum said DSA Article 28 applies and ACM is independent. Commissioned a child-rights impact assessment for Roblox, expected in spring, with platform talks and reporting to parliament. He did not undertake to direct ACM or immediately seek VLOP designation.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-VDWERF-Q": {
+      "text": "Asked for immediate measures to protect children from unsafe contact on gaming platforms, expressing concern that research alone did not address parents’ concerns.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-VDWERF": {
+      "text": "Van Marum referred to existing letters and said government could issue advisory social media ages but parents should primarily make the choice. The response did not announce a new gaming requirement.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-KATHMANN-Q": {
+      "text": "Asked that government meet researchers ESET, HackShield and Offlimits and report back on work about children’s online experiences, including gaming platform safety.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-KATHMANN": {
+      "text": "Van Marum expressed willingness to meet the researchers and examine possible measures that fit domestic and European legal frameworks. No specific new platform requirement was announced.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-WENDEL-Q": {
+      "text": "Asked what the state secretary himself would do in the near term to make Roblox safer, including toward parents.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ROBLOX-20251216-WENDEL": {
+      "text": "Van Marum referred to the child-rights impact assessment, EU work on addictive content and algorithms, and the ability of people to notify ACM. He did not announce new enforcement powers.",
+      "source": "https://zoek.officielebekendmakingen.nl/h-tk-20252026-26-4.html",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-26643-1284": {
+      "text": "Outlined proportionality, privacy, reliability and accessibility principles for age verification. Examined sector-specific measures for existing age-restricted activities, and evidence required before making social media age checks mandatory. Stated DSA-related guidance would be optional measures, not a blanket verification obligation.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0c5f0f3d-9952-4d87-9627-d763059cabfa)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-32793-848": {
+      "text": "Presented nonbinding health guidance recommending social media use from age 15 and separate guidance for communications platforms. Supported European cooperation on effective DSA implementation and age verification. Not an enacted social media access restriction.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(526b3b4f-8543-429c-a9ad-c03af174625e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-26643-1391": {
+      "text": "Released child-rights impact assessments on Instagram, Snapchat and TikTok and announced future assessments of games and streaming services. Clarified assessments are voluntary, not a regulatory compliance determination, and used to inform dialogue and parental information.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(e936159b-1d4e-4253-834d-c1c3193a6b0f)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-26643-1392": {
+      "text": "Presented a cross-government strategy to protect and empower children online. Priorities included stronger rules against harmful design, parental guidance, digital skills and cooperation. It was a policy strategy, not binding new platform duties.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(c1b48ea9-cafe-485a-8f38-7e8deb92b402)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-36719-3": {
+      "text": "Responded to Ceder and Six Dijkstra’s child-rights initiative and Van der Werf’s digital child law initiative. Discussed proportional age checks and the then absence of a statutory social media age limit. Government response to proposals, not passage of a law.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(ceb45f89-ef3d-4a92-aa6d-2a4014672b56)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-22112-4435": {
+      "text": "Released a joint non-paper with Spain supporting a statutory EU minimum age while social media remain unsafe. Recommended ex ante rights assessment, risk-based future-proof rules, harmonized enforceability, privacy-preserving age checks and broader policy tools. No new binding age threshold.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(698a3d11-0fb2-49ae-90ab-95da75765e7e)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-22112-4439": {
+      "text": "Transmitted the government assessment of the Commission’s common age-verification framework recommendation, covering privacy-friendly interoperable verification and the EU age-verification blueprint. This is a government position on a recommendation rather than binding new Dutch duties.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(0f67a549-376c-48de-a4b1-31b9f52213f0)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-KST-26643-1567": {
+      "text": "Outlined a conditional European minimum age of 15 for unsafe social media, privacy-preserving age assurance, design restrictions and assessments of Roblox, Fortnite and ChatGPT. Stated the EU’s end-2026 verification target was unrealistic in the Netherlands. Policy plans, not enacted duties.",
+      "source": "https://gegevensmagazijn.tweedekamer.nl/OData/v5/Document(3132e3fe-ed74-4541-bb18-6abb85413f13)/resource",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-26643-1297": {
+      "text": "Dral and Ceder’s motion, introduced February 20, was adopted March 4. Asked government to agree with platforms on removing harmful content and limiting addictive algorithms, with rules if agreements prove ineffective. Not binding new platform legislation.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-26643-1302": {
+      "text": "Kathmann and co-signatories’ motion, introduced February 20, was adopted March 4. Urged the government to pursue a sweeping EU prohibition of addictive and polarizing social media design. Parliamentary request, not enacted prohibition.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P03131&id=2025P03131",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-21501-33-1154": {
+      "text": "Ceder and Six Dijkstra’s motion was adopted October 2. Requested an interdepartmental age-verification taskforce, privacy-friendly technical implementation and a clear timetable for legal embedding. This was a request to government, not an enacted age-verification requirement.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-21501-33-1156": {
+      "text": "Six Dijkstra and co-signatories’ motion was adopted October 2. Requested naming and shaming large platforms that decline child-rights impact assessments and exploration of public recognition for cooperative firms. Not an enforcement order or mandatory assessment rule.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-21501-33-1158": {
+      "text": "Kathmann and Timmermans’ motion was adopted October 2. Requested EU and Dutch prohibition of radicalizing algorithms based on online tracking or interaction, and sanctions for large platforms. A parliamentary request, not enacted law.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-21501-33-1159": {
+      "text": "Van Dijk and co-signatories’ motion seeking European age limits and mandatory verification across online services, including app-store-level checks, was rejected October 2. It did not become parliamentary policy or law.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2025P16947&id=2025P16947",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-MOTION-37020-XIII-27": {
+      "text": "Ceder’s motion was adopted November 17. Requested research on mental-support AI chatbots, emphasizing crisis advice and emotional dependence among minors and vulnerable people, with progress before the 2027 summer recess. Not a chatbot ban or binding rule.",
+      "source": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P18869&id=2026P18869",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-20250715-MINORS": {
+      "text": "Highlighted DSA minors guidance on default privacy, unwanted contact, harmful content, cyberbullying and addictive design. Called on platforms to implement context-appropriate measures and noted continued oversight. Guidance recommendations do not create a separate Dutch statutory obligation.",
+      "source": "https://www.acm.nl/nl/publicaties/acm-wijst-bedrijven-op-nieuwe-europese-richtlijnen-voor-bescherming-minderjarigen-online",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-SNAPCHAT-20250909": {
+      "text": "ACM opened a DSA investigation after a child smoking-prevention foundation requested enforcement concerning illegal vape sales to minors on Snapchat. Leijten cited sufficient grounds for examination. No breach determination, fine or access block was announced.",
+      "source": "https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-SNAPCHAT-20260326-JOIN": {
+      "text": "ACM confirmed its September 2025 vape-sales inquiry became part of the Commission-led Snapchat DSA investigation, including age estimation, privacy and safety settings, harmful contacts and illegal-content reporting. One joined procedural investigation, not a second national sanction.",
+      "source": "https://www.acm.nl/nl/publicaties/europese-commissie-en-acm-bundelen-krachten-bij-onderzoek-naar-snapchat",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-20260310-PRI": {
+      "text": "ACM set 2026 supervisory priorities including child protection on Snapchat and Roblox, hosting-service illegal-content reporting and particular scrutiny of deceptive or dark-pattern practices in gaming. Announces supervisory focus, not a finding of breach.",
+      "source": "https://www.acm.nl/nl/publicaties/speerpunten-van-het-acm-toezicht-op-de-digitale-economie-2026",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-20261002-UHT": {
+      "text": "ACM assessed draft changes to its DSA powers, including interagency information sharing and anonymous platform visits. Found the proposed text enforceable subject to limitations on covert platform access. Draft assessment, not enactment or a new enforcement action.",
+      "source": "https://www.acm.nl/nl/publicaties/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening/dsa",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-20261026-ROBLOX-WOO": {
+      "text": "ACM rejected a public information request covering ongoing Roblox DSA investigation documents. Identified 135 responsive records, one already public. The decision concerned disclosure, not a child-safety breach finding, penalty or closure of the investigation.",
+      "source": "https://www.acm.nl/system/files/documents/woo-besluit-roblox.pdf",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-DSA-CHAMBER-20261111": {
+      "text": "The 12-authority chamber discussed coordinated action on nudify tools, platforms hosting sexual abuse content and practical restrictions on age-verification research. Prioritized minors, e-commerce and severe illegal content in 2027. This was a cooperative oversight discussion, not new regulation.",
+      "source": "https://www.acm.nl/nl/publicaties/beknopte-weergave-gespreksonderwerpen-dsa-kamer-11-november-2026",
+      "basis": "Historical review · exact official original body"
+    },
+    "P62-NL-ACM-AP-CHATBOT-20261130": {
+      "text": "Dutch consumer and data protection regulators opened consultation on draft chatbot guidance: disclosure of automation, accessibility, accurate information, effective human assistance and recurring risk monitoring. Responses due January 11, 2027. Draft guidance, not a chatbot-specific law.",
+      "source": "https://www.acm.nl/system/files/documents/acm-ap-leidraad-chatbots-voor-burger-klantcontact.pdf",
+      "basis": "Historical review · exact official original body"
     }
   },
   "links": {
@@ -92187,6 +94929,48 @@
     ],
     "P61-IN-LS-18-7-UNSTARRED-4255": [
       "P61-IN-LS-18-7-UNSTARRED-4255-Q"
+    ],
+    "P62-NL-2026Z07619": [
+      "P62-NL-2026Z07619-Q"
+    ],
+    "P62-NL-2026Z19020": [
+      "P62-NL-2026Z19020-Q"
+    ],
+    "P62-NL-2025Z05473": [
+      "P62-NL-2025Z05473-Q"
+    ],
+    "P62-NL-2026Z19030": [
+      "P62-NL-2026Z19030-Q"
+    ],
+    "P62-NL-2026Z19694": [
+      "P62-NL-2026Z19694-Q"
+    ],
+    "P62-NL-2026Z00464": [
+      "P62-NL-2026Z00464-Q"
+    ],
+    "P62-NL-2026Z00696": [
+      "P62-NL-2026Z00696-Q"
+    ],
+    "P62-NL-2025Z18680": [
+      "P62-NL-2025Z18680-Q"
+    ],
+    "P62-NL-2025Z18301": [
+      "P62-NL-2025Z18301-Q"
+    ],
+    "P62-NL-AH-20252026-1803": [
+      "P62-NL-AH-20252026-1803-Q"
+    ],
+    "P62-NL-ROBLOX-20251216-ZWINKELS": [
+      "P62-NL-ROBLOX-20251216-ZWINKELS-Q"
+    ],
+    "P62-NL-ROBLOX-20251216-VDWERF": [
+      "P62-NL-ROBLOX-20251216-VDWERF-Q"
+    ],
+    "P62-NL-ROBLOX-20251216-KATHMANN": [
+      "P62-NL-ROBLOX-20251216-KATHMANN-Q"
+    ],
+    "P62-NL-ROBLOX-20251216-WENDEL": [
+      "P62-NL-ROBLOX-20251216-WENDEL-Q"
     ]
   }
 }
