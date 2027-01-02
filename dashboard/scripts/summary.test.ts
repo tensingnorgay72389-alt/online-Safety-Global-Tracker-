@@ -48,6 +48,8 @@ for (const id of ['GB-ASA-KABAM-20251119','GB-ASA-NEXTERS-20251119','GB-ASA-HUTC
  assert.equal(reviewedCases[id],undefined)
 }
 assert.ok(byID.get('e76da19656e1ed2d571092aa0b6d739a')?.summary.includes('2:26-cv-01275'))
+assert.ok(byID.get('70ca35735f414946d4358352ebffe554')?.summary.includes('23.53%'))
+assert.ok(byID.get('ID-DECREE-140-2026@2026-03-17')?.summary.includes('Not a full service ban'))
 assert.ok(byID.get('e76da19656e1ed2d571092aa0b6d739a')?.citations?.includes('https://www.ftc.gov/system/files/ftc_gov/pdf/2523015robloxcomplaint.pdf'))
 assert.equal(byID.has('US-FTC-ROBLOX-2523015-20261221'),false)
 assert.ok(byID.get('KH-IREPORTS-DRAFT-2026@2026-12-09')?.summary.includes('legality and harm tests'))
