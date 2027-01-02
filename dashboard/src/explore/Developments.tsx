@@ -1,3 +1,4 @@
+import { regionOptions, matchesRegion } from '../data/regions'
 import AuditedSource from './SourceLink'
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -110,22 +111,24 @@ export default function Developments() {
   const window = developmentWindow(period)
   const kind = params.get('kind') || ''
   const market = params.get('market') || ''
+  const region = params.get('region') || ''
   const sector = params.get('sector') || ''
   const search = params.get('q') || ''
   const [limit, setLimit] = useState(24)
 
   function filter(key: string, value: string) {
     const next = new URLSearchParams(params)
+    if (key === 'region' && !matchesRegion(market,value)) next.delete('market')
     if (value) next.set(key, value)
     else next.delete(key)
     setParams(next, { replace: true })
     setLimit(24)
   }
 
-  const inWindow = useMemo(() => filterDevelopments(prepared, { period, includeHistory }), [period, includeHistory])
-  const filtered = useMemo(() => filterDevelopments(inWindow, { period, includeHistory, kind, market, sector, search }), [inWindow, period, includeHistory, kind, market, sector, search])
+  const inWindow = useMemo(() => filterDevelopments(prepared, { period, includeHistory, region }), [period, includeHistory, region])
+  const filtered = useMemo(() => filterDevelopments(inWindow, { period, includeHistory, kind, market, region, sector, search }), [inWindow, period, includeHistory, kind, market, region, sector, search])
   const groups = useMemo(() => groupDevelopments(filtered), [filtered])
-  const partialDay = useMemo(()=>reviewedCurrentDay(prepared,{period,includeHistory,kind,market,sector,search}),[period,includeHistory,kind,market,sector,search])
+  const partialDay = useMemo(()=>reviewedCurrentDay(prepared,{period,includeHistory,kind,market,region,sector,search}),[period,includeHistory,kind,market,region,sector,search])
   const marketCount = new Set(filtered.map(d => d.event.market)).size
 
   return (
@@ -165,10 +168,16 @@ export default function Developments() {
           </button>)}
         </div>
         <div className="development-fields">
+          <label>Region
+            <select aria-label="Region" value={region} onChange={ev => filter('region',ev.target.value)}>
+              <option value="">All regions</option>
+              {regionOptions.map(([id,name])=><option key={id} value={id}>{name}</option>)}
+            </select>
+          </label>
           <label>Market
             <select aria-label="Market" value={market} onChange={ev => filter('market',ev.target.value)}>
               <option value="">All markets</option>
-              {places.map(([id,name]) => <option key={id} value={id}>{name}</option>)}
+              {places.filter(([id])=>matchesRegion(id,region)).map(([id,name]) => <option key={id} value={id}>{name}</option>)}
             </select>
           </label>
           <label>Sector

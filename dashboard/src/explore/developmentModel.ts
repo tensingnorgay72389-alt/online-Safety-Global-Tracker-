@@ -1,3 +1,4 @@
+import { matchesRegion } from '../data/regions.ts'
 import {
   asOf, events, canonical, isPrimary, reviewedCases, reviewedNotes, instruments,
   directory, people, related, matchesMarket, associatedMarkets, type Item,
@@ -200,7 +201,7 @@ export function prepareDevelopments(items: Item[] = events): Development[] {
   }).sort((a,b) => b.event.date.localeCompare(a.event.date) || a.event.id.localeCompare(b.event.id))
 }
 
-export type DevelopmentFilters = { period: Period; includeHistory: boolean; kind?: string; market?: string; sector?: string; search?: string; cutoff?: string }
+export type DevelopmentFilters = { period: Period; includeHistory: boolean; kind?: string; market?: string; region?: string; sector?: string; search?: string; cutoff?: string }
 export function filterDevelopments(all: Development[], f: DevelopmentFilters) {
   const range = developmentWindow(f.period, f.cutoff)
   const q = normal(f.search || '')
@@ -209,6 +210,7 @@ export function filterDevelopments(all: Development[], f: DevelopmentFilters) {
     return e.date >= range.from && e.date < range.cutoff &&
       (f.includeHistory || d.collected) &&
       (!f.kind || d.kind === f.kind) && matchesMarket(e, f.market) &&
+      (!f.region || associatedMarkets(e).some(m=>matchesRegion(m,f.region))) &&
       (!f.sector || d.sectors.includes(f.sector)) &&
       (!q || normal([
         ...associatedMarkets(e).flatMap(m=>[directory.get(m),m]), instruments.get(e.instrument)?.name,

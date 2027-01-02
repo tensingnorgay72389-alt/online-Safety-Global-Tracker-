@@ -1,0 +1,60 @@
+/* Tencent-inspired enterprise chrome, not Tencent branding. Clear hierarchy,
+   dense white workspaces, restrained blue, and unchanged semantic map colors. */
+:root{
+  --policy-canvas:#f4f6f9;--policy-ink:#172337;--policy-text:#37465a;
+  --policy-muted:#596a7e;--policy-line:#dce2ea;--policy-accent:#0052d9;
+  --policy-active:#e9f1ff;--policy-raised:#f4f6f9;--policy-card-radius:4px;--policy-control-radius:3px;
+  --color-primary:#0052d9;
+}
+.mast{background:#fff;border-top:4px solid #0052d9;border-bottom:1px solid #dce2ea}
+.mast>div{gap:0 20px;max-width:1440px;padding:14px 32px 0}
+.mast .brand{font-size:20px;letter-spacing:-.35px;font-weight:650;color:#142640}
+.mast-caption{font-size:12px;color:#596a7e;margin-left:auto}
+.mast nav{gap:0;padding:9px 0 0;align-items:stretch}
+.mast nav a{padding:12px 15px;border-radius:0;box-shadow:none;border-bottom:3px solid transparent;font-size:14px}
+.mast nav a.active{background:white;color:#0052d9;border-bottom-color:#0052d9;box-shadow:none;font-weight:650}
+.mast nav a:not(.active):hover{color:#0052d9;background:#f4f7fc}
+#dashboard-main{max-width:1440px}
+main :is(.overview,.explore,.developments) h1{font-size:clamp(27px,3vw,34px);letter-spacing:-.6px;font-weight:650}
+main :is(.overview,.explore,.developments) :is(h2,h3){letter-spacing:-.25px}
+main .overview .intro{border-bottom:1px solid var(--policy-line);padding-bottom:16px;margin-bottom:16px}
+main .overview :is(.lenses,.regions){border:1px solid var(--policy-line);background:white;padding:0;border-radius:3px;gap:0}
+main .overview :is(.lenses,.regions) button{border-radius:0;padding:8px 16px;border:0;border-right:1px solid var(--policy-line)}
+main .overview :is(.lenses,.regions) button:last-child{border-right:0}
+main .overview .regions button[aria-pressed=true]{color:#0052d9;background:#e9f1ff;border:0;border-bottom:2px solid #0052d9}
+main .overview .panel{overflow:hidden}
+main .overview .toolbar{gap:12px;flex-wrap:wrap}
+.region-control{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--policy-muted)}
+.region-control select{min-height:40px;border:1px solid var(--policy-control);background:#fff;border-radius:3px;color:var(--policy-ink);padding:8px 12px;max-width:240px}
+main .overview .search{border-radius:3px}
+main .overview .legend{background:#fff}
+main .overview .legend button{padding:15px 18px;min-height:91px;border-top:3px solid transparent}
+main .overview .legend button[aria-pressed=true]{background:#e9f1ff;border-top-color:#0052d9;box-shadow:none}
+main .overview .legend b{font-size:32px;font-weight:650;line-height:1.1}
+main .overview .atlas{background:#f2f5f9;border-radius:3px;min-height:440px}
+main .overview .canvas{grid-template-columns:minmax(0,1fr) 320px}
+main .overview .evidence{background:#fff;border-radius:3px}
+main .overview .directory{padding:20px}
+main .explore :is(.box,.entry,.cards>a),main .developments .development-card{box-shadow:none}
+main .explore .pills span:not(.hot),main .developments .development-badges span:not(.development-priority){border-radius:2px}
+main .developments .development-fields{grid-template-columns:repeat(4,minmax(120px,1fr)) auto}
+.market-directory-filters{margin:12px 0;display:flex;flex-wrap:wrap;gap:12px}
+.key-feed{margin:22px 0;background:#fff;border:1px solid var(--policy-line);border-radius:4px}
+.feed-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 20px;border-bottom:1px solid var(--policy-line)}
+.feed-heading h2{font-size:22px!important;margin:0 0 4px}
+.feed-heading p,.feed-note,.feed-empty{font-size:13px;color:var(--policy-muted)}
+.feed-heading>a{font-size:13px}
+.key-feed-list{list-style:none;margin:0;padding:0 20px}
+.key-feed-list li{display:grid;grid-template-columns:108px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--policy-line)}
+.key-feed-list time{font-size:13px;color:var(--policy-muted);font-variant-numeric:tabular-nums;padding-top:4px}
+.feed-meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--policy-muted);align-items:center}
+.feed-meta>a{font-size:13px}
+.feed-meta span{border-left:1px solid var(--policy-line);padding-left:12px}
+.feed-story h3{font-size:16px!important;margin:5px 0 3px;line-height:1.35}
+.feed-story p{font-size:13px;color:var(--policy-text);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.feed-links{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;margin-top:6px}
+.feed-more{display:block;margin:12px 20px;color:#0052d9;font-weight:600;font-size:13px;border:1px solid #8bb5f4;border-radius:3px;padding:8px 16px}
+.feed-note,.feed-empty{padding:12px 20px}
+@media(max-width:1050px){main .developments .development-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.mast>div{padding:10px 16px 0}.mast .brand{font-size:16px}.mast-caption{display:none}.mast nav a{padding:10px 12px}.region-control{width:100%;justify-content:space-between}.region-control select{flex:1;max-width:none}main .overview .canvas{grid-template-columns:minmax(0,1fr)}main .overview .atlas{min-height:clamp(245px,54vw,400px)}}
+@media(max-width:550px){main .overview .legend button{padding:10px 12px;min-height:90px}main .overview .legend b{font-size:25px}.key-feed-list li{grid-template-columns:1fr;gap:3px}.feed-heading{padding:14px 16px}.key-feed-list{padding:0 16px}.feed-note{padding:12px 16px}.feed-meta{gap:8px}.feed-meta span{padding-left:8px}.mast .brand{max-width:none}.region-control select{font-size:16px}}

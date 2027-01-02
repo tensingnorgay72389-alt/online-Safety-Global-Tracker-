@@ -1,3 +1,4 @@
+import { matchesRegion } from '../data/regions.ts'
 import register from '../../data/regulations.json' with { type: 'json' }
 import archive from '../../data/weekly.json' with { type: 'json' }
 import roster from '../../data/stakeholders.json' with { type: 'json' }
@@ -826,6 +827,7 @@ export function matches(e: Item, f: Filters) {
   const a = people.get(e.actor)
   return (
     matchesMarket(e, f.market) &&
+    (!f.region || associatedMarkets(e).some(m=>matchesRegion(m,f.region))) &&
     (!f.instrument || e.instrument === f.instrument) &&
     (!f.stage || e.stage === f.stage) &&
     (!f.kind || e.kind === f.kind) &&

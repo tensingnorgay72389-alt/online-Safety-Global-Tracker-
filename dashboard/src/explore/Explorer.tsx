@@ -1,3 +1,4 @@
+import { regionOptions, matchesRegion } from '../data/regions'
 import {legalReviewDispositions} from './legalReviewDispositions'
 import StakeholderSpectrum from './StakeholderSpectrum'
 import StakeholderRings from './StakeholderRings'
@@ -491,6 +492,9 @@ export default function Explorer() {
   }, [loc.pathname])
   const update = (key: string, value: string) => {
     const p = new URLSearchParams(params)
+    if (key === 'region' && !matchesRegion(f.market || '', value)) {
+      p.delete('market'); p.delete('instrument'); p.delete('stage'); p.delete('role')
+    }
     if (key === 'market') {
       p.delete('instrument')
       p.delete('stage')
@@ -570,7 +574,7 @@ export default function Explorer() {
   const actors = namedStakeholders()
     .filter(
       (a) =>
-        (!market || a.market === market) &&
+        (!market || a.market === market) && matchesRegion(a.market,f.region) &&
         acceptsActor(a, f) &&
         (!Object.keys(f).some((k) =>
           [
@@ -643,7 +647,7 @@ export default function Explorer() {
   )
   const regs = laws.filter(
     (r) =>
-      (!market || r.jurisdiction_id === market) &&
+      (!market || r.jurisdiction_id === market) && matchesRegion(r.jurisdiction_id,f.region) &&
       (!f.instrument || f.instrument === r.id) &&
       (!Object.keys(f).some((key) =>
         [
@@ -672,7 +676,7 @@ export default function Explorer() {
   const displayedInstrumentIds=new Set(displayGroups.map(g=>g.instrument).filter(Boolean))
   const otherRegisterProfiles=regs.filter(r=>!displayedInstrumentIds.has(canonicalInstrumentID(r.id)))
   const results = places.filter(([key, name]) =>
-    (name + ' ' + key).toLowerCase().includes((f.q || '').toLowerCase()),
+    matchesRegion(key,f.region) && (name + ' ' + key).toLowerCase().includes((f.q || '').toLowerCase()),
   )
   if (id && !place && !actor && !law)
     return (
@@ -706,7 +710,7 @@ export default function Explorer() {
             158 baseline markets · 50 US states + DC · EU framework and
             additional jurisdictions
           </p>
-          {input('q', 'Find a market by name or code')}
+          <div className="fields market-directory-filters">{select('region','Region',regionOptions.map(([k,v])=>[k,v]))}{input('q', 'Find a market by name or code')}</div>
           <div className="cards">
             {results.map(([k, n]) => (
               <Link key={k} to={path('markets', k)}>
@@ -789,13 +793,12 @@ export default function Explorer() {
           )}
           <div className="box filters">
             <div className="fields">
+              {!id && select('region','Region',regionOptions.map(([k,v])=>[k,v]))}
               {!id &&
                 select(
                   'market',
                   'Market',
-                  f.week
-                    ? places.filter(([k]) => weeklyMarkets.has(k))
-                    : places,
+                  places.filter(([k]) => matchesRegion(k,f.region) && (!f.week || weeklyMarkets.has(k))),
                 )}
               {input('q', 'Search history')}
               {input('topic', 'Topic or proposition')}
@@ -805,7 +808,7 @@ export default function Explorer() {
                   'instrument',
                   'Instrument',
                   Array.from(instruments)
-                    .filter(([, r]) => !market || r.market === market)
+                    .filter(([, r]) => (!market || r.market === market) && matchesRegion(r.market,f.region))
                     .map(([k, r]) => [k, r.name]),
                 )}
               {select('stage', 'Stage', unique(base.map((e) => e.stage)).map(v=>[v,displayStage(v)||'Stage unknown']))}

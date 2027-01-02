@@ -9,7 +9,9 @@ import {
 import { Comparison } from './Comparison'
 import { displayPolicyText, displayProse, formatUSDate } from '../explore/presentation'
 import { Link } from 'react-router-dom'
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
+import { regionOptions, regionLabel, matchesRegion } from '../data/regions'
+const KeyDevelopments = lazy(() => import('./KeyDevelopments'))
 import {
   sectors,
   type Sector,
@@ -190,6 +192,7 @@ Separate from this regulatory assessment.
 export default function Overview() {
   const [lens, setLens] = useState<Lens>('safety')
   const [area, setArea] = useState<Area>('world')
+  const [region, setRegion] = useState('')
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<Band>()
   const [id, setId] = useState('DE')
@@ -231,14 +234,14 @@ export default function Overview() {
       .join(' ')
       .toLowerCase()
       .includes(query.toLowerCase().trim())
-  const matches = rows.filter(match)
+  const matches = rows.filter(r=>matchesRegion(r.id,region) && match(r))
   const visible = matches.filter((r) => !filter || r.band === filter)
   const current =
     visible.find((r) => r.id === id) ||
     visible.find((r) => r.review) ||
     visible[0]
   const directoryRows = inventory
-    ? all.filter((r) => match(r) && (!filter || r.band === filter))
+    ? all.filter((r) => matchesRegion(r.id,region) && match(r) && (!filter || r.band === filter))
     : visible
   const activeDirectory = seed && area==='world' && activeOnly && !query && !filter
   const directory = activeDirectory ? directoryRows.filter(r=>r.band!=='none' && r.band!=='grey') : directoryRows
@@ -248,6 +251,7 @@ export default function Overview() {
   function switchArea(next: Area) {
     setInventory(false)
     setArea(next)
+    setRegion('')
     setFilter(undefined)
     setQuery('')
     setId(next === 'us' ? 'US-CA' : 'DE')
@@ -331,6 +335,12 @@ export default function Overview() {
               </button>
             ))}
           </div>
+          <label className="region-control">Region
+            <select aria-label="Region" value={region} onChange={e=>{setRegion(e.target.value);setFilter(undefined);if(area!=='world')setArea('world');setInventory(false)}}>
+              <option value="">All regions</option>
+              {regionOptions.map(([key,name])=><option key={key} value={key}>{name}</option>)}
+            </select>
+          </label>
           <label className="search">
             <svg
               width="18"
@@ -379,7 +389,7 @@ export default function Overview() {
         <div className="legend-caption">
           {seed ? 'Current market categories' : 'Source-reviewed market assessments'} ·{' '}
           {area === 'world'
-            ? '158 markets · EU rules shared'
+            ? region ? regionLabel(region) : '158 markets · EU rules shared'
             : area === 'us'
               ? '50 states and DC'
               : '27 members · EU law only'}
@@ -421,11 +431,12 @@ export default function Overview() {
                 : 'source-supported assessments'}
             {!seed && <> · {visible.filter(r=>!r.review).length} unresolved</>}
           </span>
-          {(query || filter || sector.length > 0) && (
+          {(query || filter || region || sector.length > 0) && (
             <button
               onClick={() => {
                 setQuery('')
                 setFilter(undefined)
+                setRegion('')
                 setSector([])
               }}
             >
@@ -466,6 +477,7 @@ export default function Overview() {
           <Link to="/explore/coverage">Coverage and methodology →</Link>
         </details>
       </div>
+      <Suspense fallback={<section className="key-feed">Loading key developments…</section>}><KeyDevelopments region={region || (area==='eu'?'europe':area==='us'?'north-america':'')} /></Suspense>
       <section className="directory">
         <h2>Market directory</h2>
         {seed && area==='world' && <div className="regions" role="group" aria-label="Market directory scope">
